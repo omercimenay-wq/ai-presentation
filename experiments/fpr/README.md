@@ -2,7 +2,7 @@
 
 Bir nesneye vurunca çıkan ses, nasıl dağıldığı veya hangi tarafının daha fazla titreştiği bize ne anlatır? Bu çalışmada girdiyi sabit işlemlerle yokluyor, tepkileri ayrı tutuyor ve en yakın ortalama tepkiyi veren odayı seçiyoruz. Karar sırasında gerçek görev etiketi verilmez. Ek bir yönlendirici eğitilmez.
 
-**Son tamamlanan deney [V5 · Boş yankı](v5/).** Özgün çevre seslerinde V4'e göre +8,00 puan, görülmemiş 40 sınıfta +2,75 puan. Ek sınamada doğru tür %89,38, doğru kaynak %64,54. V6'da aynı türdeki kaynakları ayırmak için bölgeler arası farkları sınayacağız.
+**Son tamamlanan deney [V6 · Bölgeler arası farklar](v6/).** Ses çifti +1,69 puan, hareket çifti −3,81 puan. Altı odada V5 %64,44, V6 %62,50. V5'i koruyoruz.
 
 | Sürüm | Neyi değiştirdik? | Ne öğrendik? |
 |---|---|---|
@@ -11,5 +11,6 @@ Bir nesneye vurunca çıkan ses, nasıl dağıldığı veya hangi tarafının da
 | [V3](v3/) | Görüntü, ses ve hareketten altı kaynağı sırayla ekledik | Altı kaynakta bölgesel profil ortak harita merkezini ortalama 4,29 puan geçti. Benzer kaynaklar karıştı. |
 | [V4](v4/) | İki ses kaynağında en enerjik kesitle orta kesiti karşılaştırdık | ESC-10 %26,75 → %21,25. Konuşma %66,75 → %73,25. |
 | [V5](v5/) | Boş orta haritada en enerjik kesite döndük. Altı kaynağı 2.400 ek örnekle de sınadık. | Çevre sesinde V3'e göre fark eski grupta +2,50, ek grupta −2,50 puan. |
+| [V6](v6/) | Her yoklamanın dört bölgesini ortak düzey ve üç farkla ifade ettik | Çift ortalaması %63,97 → %62,91. Yeni 300 örnekte altı oda doğruluğu %64 → %60. |
 
-V1 ve V2'de rakam çiftleri, V3–V5'te farklı veri kaynakları birer odadır. V2 ile V3'ün yüzdeleri doğrudan çıkarılamaz. Her sürümün kendi karşılaştırmaları ilgili klasördedir. Projenin [günlük deneyleri](../../daily/) ayrı bir dizidir.
+V1 ve V2'de rakam çiftleri, V3–V6'da farklı veri kaynakları birer odadır. V2 ile V3'ün yüzdeleri doğrudan çıkarılamaz. Her sürümün kendi karşılaştırmaları ilgili klasördedir. Projenin [günlük deneyleri](../../daily/) ayrı bir dizidir.
