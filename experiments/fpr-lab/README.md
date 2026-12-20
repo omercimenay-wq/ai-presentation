@@ -1,0 +1,9 @@
+# FPR · Serbest araştırma
+
+Bu dizin `fpr-lab` dalında, [ana FPR serisinden](https://github.com/omercimenay-wq/ai-presentation/tree/main/experiments/fpr) bağımsız ilerliyor. Her numara ayrı bir soruyu temsil ediyor. Olumsuz bulgular da burada kalıyor.
+
+**Ortak hipotez** — Bir girdinin sabit müdahalelere verdiği tepkiler, hangi görevden geldiğine dair bilgi taşıyabilir. Hiçbir model eğitmeden ve testte doğru odayı söylemeden bu bilginin sınırlarını ölçüyoruz. Her deney kendi kontrolünü, çalıştırma komutunu, sayısal sonuçlarını ve yorumunu içeriyor.
+
+| İstanbul tarihi | Deney | Ana bulgu |
+|---|---|---|
+| 20 Aralık 2026 | [001 · İki darbenin sırası önemli mi?](001-darbe-sirasi/) | Altı kaynakta %64,08. Bağımsız yön kontrolüne göre +5,96 puan. V3 karşısındaki +0,67 puan beş bölmenin ikisinde tersine döndü. |
