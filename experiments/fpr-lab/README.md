@@ -7,3 +7,4 @@ Bu dizin `fpr-lab` dalında, [ana FPR serisinden](https://github.com/omercimenay
 | İstanbul tarihi | Deney | Ana bulgu |
 |---|---|---|
 | 20 Aralık 2026 | [001 · İki darbenin sırası önemli mi?](001-darbe-sirasi/) | Altı kaynakta %64,08. Bağımsız yön kontrolüne göre +5,96 puan. V3 karşısındaki +0,67 puan beş bölmenin ikisinde tersine döndü. |
+| 20 Aralık 2026 | [002 · İki denge kuralı ters yönü gösterirse](002-ters-denge/) | Aynı yerde ters tepkiler %57,92, bağımsız eşleştirme %61,00. 001'de ilk üç odanın kaybını ağırlıkla yeni rakipler açıkladı. |
