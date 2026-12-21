@@ -15,3 +15,4 @@ Bu dizin `fpr-lab` dalında, [ana FPR serisinden](https://github.com/omercimenay
 | 21 Aralık 2026 | [007 · Bağlantılar değişince yankılar birlikte mi oynuyor?](007-baglanti-dalgalanmasi/) | Yeni 400 seste ortak bağlantı %52,50, bağımsız kontrol %51,00, 006 hizalı %53,00. Beş bölmenin üçünde kazanım, ikisinde eşitlik. |
 | 21 Aralık 2026 | [008 · Kırılgan geçitler yan yana mı?](008-kirilgan-gecit/) | 2.000 yeni görüntüde komşu hasar %89,80, sırasız kontrol %89,70, 007 ortak %91,05. Dokuz düzeltme ve yedi kayıp. Komşuluk ölçütü karşılanmadı. |
 | 21 Aralık 2026 | [009 · Tek geçit tesadüfen de oluşur mu?](009-tek-gecit/) | 2.000 yeni görüntüde beklenen hasarı çıkarınca %91,25 → %91,10. Temel 28 tepkiye beklenen hasarı ekleyen kontrol %92,25 verdi. |
+| 21 Aralık 2026 | [010 · Parlak noktalar kat değiştirebilir mi?](010-katlar-arasi/) | 2.000 yeni görüntüde satır içi %91,30, pencere içi %90,50, tüm harita %88,25. Satır yöntemi iki kontrolü birlikte 3/5 bölmede geçti. |
