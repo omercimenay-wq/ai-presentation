@@ -2,7 +2,7 @@
 
 Bir nesneye vurunca çıkan ses, nasıl dağıldığı veya hangi tarafının daha fazla titreştiği bize ne anlatır? Bu çalışmada girdiyi sabit işlemlerle yokluyor, tepkileri ayrı tutuyor ve en yakın ortalama tepkiyi veren odayı seçiyoruz. Karar sırasında gerçek görev etiketi verilmez. Ek bir yönlendirici eğitilmez.
 
-**Son tamamlanan deney [V9 · Bölge içi satır ayrıntısı](v9/).** Haritanın satırlarını bölge içinde ortalamak koşu kaynağı doğruluğunu telefonda 46,98, saatte 40,09 puan düşürdü. V10'da değerleri koruyup satır sırasını sınayacağız.
+**Son tamamlanan deney [V10 · Frekans satırlarının sırası](v10/).** Koşuda değerleri koruyup yerlerini silmek, WISDM seçimini telefonda 51,46 ve saatte 44,73 puan düşürdü. V11 aynı etkiyi V5 yoklamalarında sınayacak.
 
 | Sürüm | Neyi değiştirdik? | Ne öğrendik? |
 |---|---|---|
@@ -15,5 +15,6 @@ Bir nesneye vurunca çıkan ses, nasıl dağıldığı veya hangi tarafının da
 | [V7](v7/) | V5'in tepki ölçeğini her odanın kendi içindeki saçılımdan hesapladık | Ses +0,75, hareket −1,63 puan. V5'in hareket türü başarısı telefonda %92, saatte %78. |
 | [V8](v8/) | V5'i sabit tutup WISDM telefon ve saat testini koşuda tekrarladık | Hareket %97,48 / %96,43. Doğru kaynak %30,54 / %55,02. Saatte hareket kaybı yalnız üç bölmede görüldü. |
 | [V9](v9/) | Harita kontrolünde bölge içindeki dört satırı sütun sütun ortaladık | Koşuda WISDM seçimi telefonda %67,68 → %20,70, saatte %67,75 → %27,66. Ek pencerelerde de kayıp görüldü. |
+| [V10](v10/) | Harita kontrolünde her bölgesel sütunun dört değerini sıraladık | Koşuda WISDM seçimi telefonda %67,68 → %16,22, saatte %67,75 → %23,02. Eski etkinliklerde fark küçük kaldı. |
 
-V1 ve V2'de rakam çiftleri, V3–V9'da farklı veri kaynakları birer odadır. V2 ile V3'ün yüzdeleri doğrudan çıkarılamaz. Her sürümün kendi karşılaştırmaları ilgili klasördedir. Projenin [günlük deneyleri](../../daily/) ayrı bir dizidir.
+V1 ve V2'de rakam çiftleri, V3–V10'da farklı veri kaynakları birer odadır. V2 ile V3'ün yüzdeleri doğrudan çıkarılamaz. Her sürümün kendi karşılaştırmaları ilgili klasördedir. Projenin [günlük deneyleri](../../daily/) ayrı bir dizidir.
