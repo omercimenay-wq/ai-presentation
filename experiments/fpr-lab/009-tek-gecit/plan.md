@@ -1,0 +1,13 @@
+# 009 · Ölçüm öncesi plan
+
+21 Aralık 2026 · 15.08 İstanbul · [Başlangıç](https://github.com/omercimenay-wq/ai-presentation/commit/18fa45a470ad62c6bec09877d9ebb7fbcadb9d19)
+
+[008](../008-kirilgan-gecit/) yeni görüntülerde ortalama hasarla %90,85, komşu hasarla %89,80 verdi. Tek geçit ne kadar kırılgan? Satırlardaki parlak değerlerin çokluğu zaten kırılganlığı belirliyor olabilir. Öngörümüz, rastlantısal hizanın payını çıkarınca özellikle ince yazı çizgilerindeki yapının kaynak seçiminde daha iyi okunacağı.
+
+**Tek sınama.** Her 8×8 haritada iki kutup (x ve 1−x), iki eksen ve 4, 6, 8 satırlık kayan pencereler. 008'in çapraz geçişine izin vermeyerek düz yol hasarını ve aynı yolların rastlantısal karşılığını tam hesapla. Bir sütunun gücü en küçük hücresi. Tek bir hücreyi kapatarak en güçlü geçişte oluşturulabilecek en büyük kayıp D, en iyi iki sütun gücünün farkı. N, her satırın sekiz değerini bağımsız ve eşit olasılıklı permütasyonlarla yeniden dizince D'nin tam beklentisi. Satırlar veya sütunlar arasında değer aktarma. Her yönde satır o yönün enine kesitidir.
+
+**Aday ve kontrol.** Pencere ortalamalarıyla 12 ayrı D−N tepkisini 001'in değişmeyen 28 darbe tepkisine ekle. Birincil kontrol aynı 28 + 12 düz D, tek fark N çıkarmak. Aynı iki ölçümün toplamı D+N işaret kontrolü. Ayrıca N, tek başına 12'li okumalar, 008'in esnek yol yöntemleri, 007, 006, 001, bölgesel, harita ve sabit rastgele kontroller yeniden ölçülecek. 008 ile fark tek başına hizayı ayırmaz.
+
+**Karar.** Ana ölçüt altı oda açıkken yeni 2.000 görüntüde askı öncesi doğru kaynak yüzdesi. D−N, D'yi eşit tohum ortalamasında ve en az dört tohumda kesin olarak geçmeli. Eşitlik galibiyet sayılmaz. Ayrıca D+N ve N ortalamalarını aşmalı. Herhangi biri sağlanmazsa çıkarma hipotezi desteklenmez. Sürdürmek için ek olarak 008 ortalama hasarı ve 007 ortağı yeni grupta ortalamada geçmeli ve eski altı oda doğruluğunda 007 ortağın altına düşmemeli. Hiçbir yöntemi sonuçtan seçme.
+
+**Veri ve denetimler.** 008'in 101–105 bölmeleri, 240/80/80, aynı referans merkezleri kuralı ve ayrı kalibrasyon yüzdeliği. Her iki resmî görüntü testinden sınıf ve tohum başına 20 örnek (91000 + 10 × tohum + oda). Önceki beş bölmedeki tüm görüntüleri, 008 eklerini ve birebir eş 8×8 haritaları dışla. Aynı koleksiyonlar, yeni kişiler garanti edilemez. 008'in eklerini yalnız tekrar kontrolü için puanla. Sınıflar yalnız örnekleme ve değerlendirmede. Eğitim ve testten ayar seçimi yok. Tohum bazında karışmalar, eşleşmiş doğru/yanlış geçişleri, eski odalar, askı, kabul, makro F1 ve örnek standart sapmasını raporla. Küçük ızgarada tüm dizilimleri sayarak N'yi denetle. Maliyet için bir ısınma, beş tekrar, tek CPU iş parçacığı, yalnız referans girdileri.
