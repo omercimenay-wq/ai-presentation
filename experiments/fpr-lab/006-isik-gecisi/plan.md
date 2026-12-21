@@ -1,0 +1,15 @@
+# 006 · Ölçümden önce
+
+21 Aralık 2026 · 06.06 İstanbul · [Başlangıç](https://github.com/omercimenay-wq/ai-presentation/commit/c5744b71e7d26b74f9a04c2363d8293aa6838520)
+
+[005](../005-kodlu-seritler/) altı oda açıkken 400 konuşmanın 136'sını çevre sesine, 400 çevre sesinin 169'unu konuşmaya gönderdi. Önceki hız çalışmasından bağımsız bir ayrım sorusu soruyoruz. Art arda gelen güçlü şeritler aynı geçiş yoluna denk geliyorsa, ortada ışığı eşit dağıtmak çıkışı değiştirebilir. Bu tepkinin konuşmayla çevre sesini ayırmaya yardım edeceğini öngörüyoruz.
+
+**Tek değişken.** 001'in 28 sayısı ortak. 005'in 12 kayması yerine şu 12 tepkiyi ekle. 8×8 haritayı her iki eksende, hem x hem 1−x geçirgenliğiyle oku. Uzunluğu 2, 4, 8 olan tüm ardışık pencerelerde eşit ışıkla başla. Her katmanda ışığı geçirgenlikle çarp. Sonraki katmana geçerken yarısını düz, dörtte birerini yanlara gönder. Kenarı aşan pay yerinde kalsın. İkinci okumada yalnız orta geçişte bütün ışığı sekiz kanala eşit dağıt. Her uzunlukta pencerelerin toplam çıkışları A ve B için (A−B)/(A+B) tut. Payda sıfırsa sonuç sıfır.
+
+**Kontroller.** Aynı 28 sayının yanında yalnız A, yalnız B veya orta geçişin kanallarını karıştırıp aynı oranı kullanan 12 sayı. Karıştırmada her çekilişin tek sabit permütasyonu bütün örneklere ve pencerelere uygulanır. 32 çekilişin ölçümleri ortalanır. Profil tek başına, 001, 005, V3 bölgesel, doğrudan harita ve 32 sabit rastgele izdüşüm de ölçülür. Yönlü geçişlerin ayırt ettiği ama her bitişik çiftin ışık toplamının aynı olduğu yapay bir örnek ve ayna simetrisi sınaması eklenecek.
+
+**Öncelikli ölçüt.** Altı oda açık, askıdan önce 80 FSDD ve 80 ESC-10 girdisinde doğru kaynağı seçme yüzdesi. İki ses birbirine giderse de başka odaya giderse de hata. Yeni profil yalnız A, yalnız B ve karışık geçişin her birini hem beş tohumun eşit ortalamasında hem en az dörder tohumda geçerse hizalama açıklaması desteklenecek. Herhangi bir koşul eksikse mekanizma için kanıt yetersiz. Sürdürmek için ayrıca 005'e karşı ses doğruluğu artmalı, iki yönlü ses hatası azalmalı, genel doğruluk düşmemeli ve ek ses sınamasında 005 geçilmeli. En iyi kontrolü sonradan seçmek veya kuralı değiştirmek yok.
+
+**Sabitler.** 005 ile aynı 101–105 bölmeleri, sıra, 240 referans, 80 kalibrasyon, 80 test / oda. Karar yalnız o ana kadar görülen oda ortalamalarına uzaklıkla. Harita dışında ortak standart sapma, askı için ayrı kalibrasyon marjlarının 10. yüzdeliği. Ek kontrol olarak 004'ün hareket pencerelerini koru. Ek ses için tüm eski bölmelerin FSDD indislerini dışla, test konuşmacısının her rakamından dört farklı kayıt al. ESC-50'de ESC-10 dışı 40 sınıftan aynı test katında birer kayıt al. Aynı özgün çevre kaydını tekrar kullanma. Bu verileri yalnız sınamada kullan.
+
+Makro F1, karışmalar, askı, kabul, ilk üç odadaki değişim, örnek standart sapması, işlem ve bellek maliyeti raporlanacak. Zamanlama yalnız referansta, bir ısınma ve beş tekrarın medyanıyla, tek iş parçacığında 005 ve 006 tam profilleri için yapılacak. Kişi ve testlerin sürümler arasında tekrarı genelleme yorumunu sınırlıyor. Model eğitimi ve test üzerinden ayar seçimi yok.
