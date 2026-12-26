@@ -1,0 +1,14 @@
+BAŞLA ana Mon Dec 21 21:20:25 2026
+('ana', 102, 'merkez', 8, 45.4)
+('ana', 101, 'merkez', 20, 63.44)
+('ana', 102, 'ornek', 8, 75.84)
+('ana', 101, 'merkez', 8, 78.93)
+('ana', 101, 'ornek', 8, 94.24)
+('ana', 101, 'ornek', 20, 97.97)
+('ana', 102, 'ornek', 20, 70.82)
+('ana', 103, 'ornek', 8, 55.17)
+('ana', 103, 'merkez', 8, 56.62)
+('ana', 102, 'merkez', 20, 75.58)
+('ana', 103, 'ornek', 20, 56.84)
+('ana', 103, 'merkez', 20, 57.81)
+BİTTİ ana Mon Dec 21 21:23:01 2026

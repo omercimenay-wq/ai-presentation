@@ -1,0 +1,856 @@
+﻿senaryo,yontem,temsil,M,tohum,kaynak,A,secim
+ana,arac,merkez,8,101,Fashion-MNIST,70.15000000,Yatay simetri farkı + Hellinger + Yerel sıra
+ana,arac,merkez,8,101,MNIST,85.53995197,Yatay simetri farkı + Hellinger + Yerel sıra
+ana,arac,merkez,8,101,Optdigits,91.39508335,Yatay simetri farkı + Hellinger + Yerel sıra
+ana,arac,merkez,8,102,Fashion-MNIST,67.75000000,Hellinger + Yerel sıra
+ana,arac,merkez,8,102,MNIST,86.78353235,Hellinger + Yerel sıra
+ana,arac,merkez,8,102,Optdigits,93.25857185,Hellinger + Yerel sıra
+ana,arac,merkez,8,103,Fashion-MNIST,68.65000000,Hellinger + Yerel sıra
+ana,arac,merkez,8,103,MNIST,86.39608497,Hellinger + Yerel sıra
+ana,arac,merkez,8,103,Optdigits,91.92094286,Hellinger + Yerel sıra
+ana,arac,merkez,20,101,Fashion-MNIST,75.50000000,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+ana,arac,merkez,20,101,MNIST,90.65748898,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+ana,arac,merkez,20,101,Optdigits,94.02519027,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+ana,arac,merkez,20,102,Fashion-MNIST,73.90000000,Merkezli kosinüs + Yerel sıra
+ana,arac,merkez,20,102,MNIST,90.60325260,Merkezli kosinüs + Yerel sıra
+ana,arac,merkez,20,102,Optdigits,95.82366033,Merkezli kosinüs + Yerel sıra
+ana,arac,merkez,20,103,Fashion-MNIST,73.35000000,Merkezli kosinüs + Yerel sıra
+ana,arac,merkez,20,103,MNIST,90.90890915,Merkezli kosinüs + Yerel sıra
+ana,arac,merkez,20,103,Optdigits,95.09813077,Merkezli kosinüs + Yerel sıra
+ana,arac,ornek,8,101,Fashion-MNIST,64.45000000,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+ana,arac,ornek,8,101,MNIST,65.79671423,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+ana,arac,ornek,8,101,Optdigits,83.03645858,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+ana,arac,ornek,8,102,Fashion-MNIST,56.55000000,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+ana,arac,ornek,8,102,MNIST,55.98905622,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+ana,arac,ornek,8,102,Optdigits,83.90780688,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+ana,arac,ornek,8,103,Fashion-MNIST,54.95000000,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+ana,arac,ornek,8,103,MNIST,64.56878928,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+ana,arac,ornek,8,103,Optdigits,85.58078473,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+ana,arac,ornek,20,101,Fashion-MNIST,65.25000000,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+ana,arac,ornek,20,101,MNIST,76.53413692,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+ana,arac,ornek,20,101,Optdigits,88.45279451,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+ana,arac,ornek,20,102,Fashion-MNIST,65.35000000,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+ana,arac,ornek,20,102,MNIST,74.50697029,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+ana,arac,ornek,20,102,Optdigits,90.89671756,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+ana,arac,ornek,20,103,Fashion-MNIST,65.95000000,Kaydır → yön histogramı + Hellinger + Yerel sıra
+ana,arac,ornek,20,103,MNIST,79.69552654,Kaydır → yön histogramı + Hellinger + Yerel sıra
+ana,arac,ornek,20,103,Optdigits,84.99209351,Kaydır → yön histogramı + Hellinger + Yerel sıra
+ana,arsiv,merkez,8,101,Fashion-MNIST,73.65000000,Piksel + Hellinger + Merkezli kosinüs
+ana,arsiv,merkez,8,101,MNIST,87.80691310,Piksel + Hellinger + Merkezli kosinüs
+ana,arsiv,merkez,8,101,Optdigits,94.07895597,Piksel + Hellinger + Merkezli kosinüs
+ana,arsiv,merkez,8,102,Fashion-MNIST,73.50000000,Enerji normu + Yerel kontrast + Düşük frekanslı DCT
+ana,arsiv,merkez,8,102,MNIST,88.10586872,Enerji normu + Yerel kontrast + Düşük frekanslı DCT
+ana,arsiv,merkez,8,102,Optdigits,93.80632208,Enerji normu + Yerel kontrast + Düşük frekanslı DCT
+ana,arsiv,merkez,8,103,Fashion-MNIST,73.75000000,Piksel + Enerji normu + Yerel sıra
+ana,arsiv,merkez,8,103,MNIST,87.88301085,Piksel + Enerji normu + Yerel sıra
+ana,arsiv,merkez,8,103,Optdigits,94.25078987,Piksel + Enerji normu + Yerel sıra
+ana,arsiv,merkez,20,101,Fashion-MNIST,78.25000000,DCT genliği + Yerel kontrast + Hellinger
+ana,arsiv,merkez,20,101,MNIST,91.11190688,DCT genliği + Yerel kontrast + Hellinger
+ana,arsiv,merkez,20,101,Optdigits,95.98904297,DCT genliği + Yerel kontrast + Hellinger
+ana,arsiv,merkez,20,102,Fashion-MNIST,78.50000000,Difüzyon → Laplace + Yerel kontrast + Hellinger
+ana,arsiv,merkez,20,102,MNIST,91.17688886,Difüzyon → Laplace + Yerel kontrast + Hellinger
+ana,arsiv,merkez,20,102,Optdigits,95.09308026,Difüzyon → Laplace + Yerel kontrast + Hellinger
+ana,arsiv,merkez,20,103,Fashion-MNIST,77.90000000,Piksel + Fourier + Hellinger
+ana,arsiv,merkez,20,103,MNIST,91.33298659,Piksel + Fourier + Hellinger
+ana,arsiv,merkez,20,103,Optdigits,96.09317365,Piksel + Fourier + Hellinger
+ana,arsiv,ornek,8,101,Fashion-MNIST,63.40000000,DCT genliği + Enerji normu + Yerel sıra
+ana,arsiv,ornek,8,101,MNIST,68.25997508,DCT genliği + Enerji normu + Yerel sıra
+ana,arsiv,ornek,8,101,Optdigits,81.08025556,DCT genliği + Enerji normu + Yerel sıra
+ana,arsiv,ornek,8,102,Fashion-MNIST,59.10000000,Fourier + Hellinger + Sobel bileşenleri
+ana,arsiv,ornek,8,102,MNIST,68.88215844,Fourier + Hellinger + Sobel bileşenleri
+ana,arsiv,ornek,8,102,Optdigits,80.47525330,Fourier + Hellinger + Sobel bileşenleri
+ana,arsiv,ornek,8,103,Fashion-MNIST,62.05000000,Kaydır → yön histogramı + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,8,103,MNIST,69.25508874,Kaydır → yön histogramı + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,8,103,Optdigits,82.74540474,Kaydır → yön histogramı + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,20,101,Fashion-MNIST,68.60000000,Kütle merkezine kaydır + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,20,101,MNIST,82.13177017,Kütle merkezine kaydır + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,20,101,Optdigits,89.49530747,Kütle merkezine kaydır + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,20,102,Fashion-MNIST,66.20000000,DCT genliği + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,20,102,MNIST,77.31224339,DCT genliği + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,20,102,Optdigits,91.51676239,DCT genliği + Merkezli kosinüs + Yerel sıra
+ana,arsiv,ornek,20,103,Fashion-MNIST,65.25000000,Piksel + Kaydır → yön histogramı + Hellinger
+ana,arsiv,ornek,20,103,MNIST,79.99341603,Piksel + Kaydır → yön histogramı + Hellinger
+ana,arsiv,ornek,20,103,Optdigits,85.47996918,Piksel + Kaydır → yön histogramı + Hellinger
+ana,kapi,-,0,101,Fashion-MNIST,68.65000000,
+ana,kapi,-,0,101,MNIST,80.57515213,
+ana,kapi,-,0,101,Optdigits,81.34166005,
+ana,kapi,-,0,102,Fashion-MNIST,70.20000000,
+ana,kapi,-,0,102,MNIST,82.28508646,
+ana,kapi,-,0,102,Optdigits,78.82851629,
+ana,kapi,-,0,103,Fashion-MNIST,69.35000000,
+ana,kapi,-,0,103,MNIST,79.68761945,
+ana,kapi,-,0,103,Optdigits,82.68388819,
+ana,piksel,merkez,8,101,Fashion-MNIST,69.75000000,
+ana,piksel,merkez,8,101,MNIST,84.85633881,
+ana,piksel,merkez,8,101,Optdigits,94.36190098,
+ana,piksel,merkez,8,102,Fashion-MNIST,71.60000000,
+ana,piksel,merkez,8,102,MNIST,85.14549349,
+ana,piksel,merkez,8,102,Optdigits,94.64298610,
+ana,piksel,merkez,8,103,Fashion-MNIST,70.65000000,
+ana,piksel,merkez,8,103,MNIST,85.35133458,
+ana,piksel,merkez,8,103,Optdigits,94.35441472,
+ana,piksel,merkez,20,101,Fashion-MNIST,74.15000000,
+ana,piksel,merkez,20,101,MNIST,89.60701294,
+ana,piksel,merkez,20,101,Optdigits,95.81720907,
+ana,piksel,merkez,20,102,Fashion-MNIST,74.55000000,
+ana,piksel,merkez,20,102,MNIST,89.36323357,
+ana,piksel,merkez,20,102,Optdigits,96.14728175,
+ana,piksel,merkez,20,103,Fashion-MNIST,73.90000000,
+ana,piksel,merkez,20,103,MNIST,89.52878762,
+ana,piksel,merkez,20,103,Optdigits,95.69626932,
+ana,piksel,ornek,8,101,Fashion-MNIST,61.10000000,
+ana,piksel,ornek,8,101,MNIST,59.08917311,
+ana,piksel,ornek,8,101,Optdigits,75.77902289,
+ana,piksel,ornek,8,102,Fashion-MNIST,54.50000000,
+ana,piksel,ornek,8,102,MNIST,57.65969575,
+ana,piksel,ornek,8,102,Optdigits,75.42270937,
+ana,piksel,ornek,8,103,Fashion-MNIST,54.40000000,
+ana,piksel,ornek,8,103,MNIST,64.01543433,
+ana,piksel,ornek,8,103,Optdigits,77.48769669,
+ana,piksel,ornek,20,101,Fashion-MNIST,64.55000000,
+ana,piksel,ornek,20,101,MNIST,74.24626385,
+ana,piksel,ornek,20,101,Optdigits,84.08682355,
+ana,piksel,ornek,20,102,Fashion-MNIST,62.65000000,
+ana,piksel,ornek,20,102,MNIST,70.78742461,
+ana,piksel,ornek,20,102,Optdigits,87.08031003,
+ana,piksel,ornek,20,103,Fashion-MNIST,60.40000000,
+ana,piksel,ornek,20,103,MNIST,75.85819036,
+ana,piksel,ornek,20,103,Optdigits,83.02263778,
+ana,sirali,-,0,101,Fashion-MNIST,20.00000000,
+ana,sirali,-,0,101,MNIST,0.00000000,
+ana,sirali,-,0,101,Optdigits,0.00000000,
+ana,sirali,-,0,102,Fashion-MNIST,20.00000000,
+ana,sirali,-,0,102,MNIST,0.00000000,
+ana,sirali,-,0,102,Optdigits,0.00000000,
+ana,sirali,-,0,103,Fashion-MNIST,20.00000000,
+ana,sirali,-,0,103,MNIST,0.00000000,
+ana,sirali,-,0,103,Optdigits,0.00000000,
+ana,tekrar,ornek,8,101,Fashion-MNIST,33.45000000,
+ana,tekrar,ornek,8,101,MNIST,62.82124758,
+ana,tekrar,ornek,8,101,Optdigits,73.86861683,
+ana,tekrar,ornek,8,102,Fashion-MNIST,29.60000000,
+ana,tekrar,ornek,8,102,MNIST,64.99470830,
+ana,tekrar,ornek,8,102,Optdigits,69.13740642,
+ana,tekrar,ornek,8,103,Fashion-MNIST,31.35000000,
+ana,tekrar,ornek,8,103,MNIST,68.52661453,
+ana,tekrar,ornek,8,103,Optdigits,69.42648363,
+ana,tekrar,ornek,20,101,Fashion-MNIST,33.30000000,
+ana,tekrar,ornek,20,101,MNIST,75.83100875,
+ana,tekrar,ornek,20,101,Optdigits,82.43306719,
+ana,tekrar,ornek,20,102,Fashion-MNIST,40.70000000,
+ana,tekrar,ornek,20,102,MNIST,74.20487861,
+ana,tekrar,ornek,20,102,Optdigits,82.16381068,
+ana,tekrar,ornek,20,103,Fashion-MNIST,40.55000000,
+ana,tekrar,ornek,20,103,MNIST,76.99344575,
+ana,tekrar,ornek,20,103,Optdigits,78.24659538,
+ana,toplu,-,0,101,Fashion-MNIST,79.80000000,
+ana,toplu,-,0,101,MNIST,91.62365481,
+ana,toplu,-,0,101,Optdigits,93.87740269,
+ana,toplu,-,0,102,Fashion-MNIST,80.10000000,
+ana,toplu,-,0,102,MNIST,90.95995436,
+ana,toplu,-,0,102,Optdigits,94.87368290,
+ana,toplu,-,0,103,Fashion-MNIST,80.60000000,
+ana,toplu,-,0,103,MNIST,91.40817671,
+ana,toplu,-,0,103,Optdigits,94.36146519,
+az20,arac,merkez,8,101,Fashion-MNIST,58.60000000,Yön histogramı + Merkezli kosinüs + Yerel sıra
+az20,arac,merkez,8,101,MNIST,77.36582562,Yön histogramı + Merkezli kosinüs + Yerel sıra
+az20,arac,merkez,8,101,Optdigits,87.09757825,Yön histogramı + Merkezli kosinüs + Yerel sıra
+az20,arac,merkez,8,102,Fashion-MNIST,64.70000000,Eşik + Enerji normu + Kaydır → yön histogramı
+az20,arac,merkez,8,102,MNIST,71.84958413,Eşik + Enerji normu + Kaydır → yön histogramı
+az20,arac,merkez,8,102,Optdigits,84.08774961,Eşik + Enerji normu + Kaydır → yön histogramı
+az20,arac,merkez,8,103,Fashion-MNIST,59.70000000,Fourier + Hellinger + Yerel sıra
+az20,arac,merkez,8,103,MNIST,77.68915417,Fourier + Hellinger + Yerel sıra
+az20,arac,merkez,8,103,Optdigits,85.69982568,Fourier + Hellinger + Yerel sıra
+az20,arac,merkez,20,101,Fashion-MNIST,66.00000000,Yatay simetri farkı + Kaydır → yön histogramı + Merkezli kosinüs
+az20,arac,merkez,20,101,MNIST,80.01452440,Yatay simetri farkı + Kaydır → yön histogramı + Merkezli kosinüs
+az20,arac,merkez,20,101,Optdigits,82.86166752,Yatay simetri farkı + Kaydır → yön histogramı + Merkezli kosinüs
+az20,arac,merkez,20,102,Fashion-MNIST,61.50000000,DCT genliği + Kütle merkezine kaydır
+az20,arac,merkez,20,102,MNIST,73.45491719,DCT genliği + Kütle merkezine kaydır
+az20,arac,merkez,20,102,Optdigits,87.87586185,DCT genliği + Kütle merkezine kaydır
+az20,arac,merkez,20,103,Fashion-MNIST,63.60000000,Fourier + Enerji normu + Merkezli kosinüs
+az20,arac,merkez,20,103,MNIST,79.77102267,Fourier + Enerji normu + Merkezli kosinüs
+az20,arac,merkez,20,103,Optdigits,86.99719071,Fourier + Enerji normu + Merkezli kosinüs
+az20,arac,ornek,8,101,Fashion-MNIST,53.70000000,Fourier + Enerji normu + Merkezli kosinüs
+az20,arac,ornek,8,101,MNIST,71.26639782,Fourier + Enerji normu + Merkezli kosinüs
+az20,arac,ornek,8,101,Optdigits,79.33432943,Fourier + Enerji normu + Merkezli kosinüs
+az20,arac,ornek,8,102,Fashion-MNIST,59.20000000,Difüzyon → Laplace + Merkezli kosinüs + Düşük frekanslı DCT
+az20,arac,ornek,8,102,MNIST,62.95707696,Difüzyon → Laplace + Merkezli kosinüs + Düşük frekanslı DCT
+az20,arac,ornek,8,102,Optdigits,77.60939908,Difüzyon → Laplace + Merkezli kosinüs + Düşük frekanslı DCT
+az20,arac,ornek,8,103,Fashion-MNIST,60.00000000,Düşey simetri farkı + Kaydır → yön histogramı + Hellinger
+az20,arac,ornek,8,103,MNIST,67.17277247,Düşey simetri farkı + Kaydır → yön histogramı + Hellinger
+az20,arac,ornek,8,103,Optdigits,73.27685172,Düşey simetri farkı + Kaydır → yön histogramı + Hellinger
+az20,arac,ornek,20,101,Fashion-MNIST,66.00000000,Yatay simetri farkı + Kaydır → yön histogramı + Merkezli kosinüs
+az20,arac,ornek,20,101,MNIST,80.01452440,Yatay simetri farkı + Kaydır → yön histogramı + Merkezli kosinüs
+az20,arac,ornek,20,101,Optdigits,82.86166752,Yatay simetri farkı + Kaydır → yön histogramı + Merkezli kosinüs
+az20,arac,ornek,20,102,Fashion-MNIST,61.50000000,DCT genliği + Kütle merkezine kaydır
+az20,arac,ornek,20,102,MNIST,73.45491719,DCT genliği + Kütle merkezine kaydır
+az20,arac,ornek,20,102,Optdigits,87.87586185,DCT genliği + Kütle merkezine kaydır
+az20,arac,ornek,20,103,Fashion-MNIST,63.60000000,Fourier + Enerji normu + Merkezli kosinüs
+az20,arac,ornek,20,103,MNIST,79.77102267,Fourier + Enerji normu + Merkezli kosinüs
+az20,arac,ornek,20,103,Optdigits,86.99719071,Fourier + Enerji normu + Merkezli kosinüs
+az20,kapi,-,0,101,Fashion-MNIST,40.50000000,
+az20,kapi,-,0,101,MNIST,16.43855152,
+az20,kapi,-,0,101,Optdigits,25.27660270,
+az20,kapi,-,0,102,Fashion-MNIST,31.25000000,
+az20,kapi,-,0,102,MNIST,28.05182118,
+az20,kapi,-,0,102,Optdigits,34.02740813,
+az20,kapi,-,0,103,Fashion-MNIST,28.60000000,
+az20,kapi,-,0,103,MNIST,15.27171643,
+az20,kapi,-,0,103,Optdigits,37.91056949,
+az20,piksel,merkez,8,101,Fashion-MNIST,59.50000000,
+az20,piksel,merkez,8,101,MNIST,75.28391621,
+az20,piksel,merkez,8,101,Optdigits,87.04206938,
+az20,piksel,merkez,8,102,Fashion-MNIST,63.75000000,
+az20,piksel,merkez,8,102,MNIST,71.23553777,
+az20,piksel,merkez,8,102,Optdigits,82.68891535,
+az20,piksel,merkez,8,103,Fashion-MNIST,59.70000000,
+az20,piksel,merkez,8,103,MNIST,76.28328573,
+az20,piksel,merkez,8,103,Optdigits,84.44815645,
+az20,piksel,merkez,20,101,Fashion-MNIST,60.30000000,
+az20,piksel,merkez,20,101,MNIST,76.77888777,
+az20,piksel,merkez,20,101,Optdigits,85.01889465,
+az20,piksel,merkez,20,102,Fashion-MNIST,63.90000000,
+az20,piksel,merkez,20,102,MNIST,74.37002768,
+az20,piksel,merkez,20,102,Optdigits,82.33810369,
+az20,piksel,merkez,20,103,Fashion-MNIST,60.00000000,
+az20,piksel,merkez,20,103,MNIST,75.94312542,
+az20,piksel,merkez,20,103,Optdigits,85.32898321,
+az20,piksel,ornek,8,101,Fashion-MNIST,50.70000000,
+az20,piksel,ornek,8,101,MNIST,62.92739819,
+az20,piksel,ornek,8,101,Optdigits,72.77546653,
+az20,piksel,ornek,8,102,Fashion-MNIST,56.60000000,
+az20,piksel,ornek,8,102,MNIST,57.43798221,
+az20,piksel,ornek,8,102,Optdigits,73.42137087,
+az20,piksel,ornek,8,103,Fashion-MNIST,54.40000000,
+az20,piksel,ornek,8,103,MNIST,61.15082749,
+az20,piksel,ornek,8,103,Optdigits,76.65603648,
+az20,piksel,ornek,20,101,Fashion-MNIST,60.30000000,
+az20,piksel,ornek,20,101,MNIST,76.77888777,
+az20,piksel,ornek,20,101,Optdigits,85.01889465,
+az20,piksel,ornek,20,102,Fashion-MNIST,63.90000000,
+az20,piksel,ornek,20,102,MNIST,74.37002768,
+az20,piksel,ornek,20,102,Optdigits,82.33810369,
+az20,piksel,ornek,20,103,Fashion-MNIST,60.00000000,
+az20,piksel,ornek,20,103,MNIST,75.94312542,
+az20,piksel,ornek,20,103,Optdigits,85.32898321,
+az20,sirali,-,0,101,Fashion-MNIST,28.10000000,
+az20,sirali,-,0,101,MNIST,0.35549297,
+az20,sirali,-,0,101,Optdigits,1.06504179,
+az20,sirali,-,0,102,Fashion-MNIST,19.75000000,
+az20,sirali,-,0,102,MNIST,6.51219313,
+az20,sirali,-,0,102,Optdigits,0.00000000,
+az20,sirali,-,0,103,Fashion-MNIST,20.00000000,
+az20,sirali,-,0,103,MNIST,0.50251256,
+az20,sirali,-,0,103,Optdigits,0.00000000,
+az20,tekrar,ornek,8,101,Fashion-MNIST,30.75000000,
+az20,tekrar,ornek,8,101,MNIST,67.15709651,
+az20,tekrar,ornek,8,101,Optdigits,63.98561890,
+az20,tekrar,ornek,8,102,Fashion-MNIST,31.45000000,
+az20,tekrar,ornek,8,102,MNIST,53.47566510,
+az20,tekrar,ornek,8,102,Optdigits,76.53199950,
+az20,tekrar,ornek,8,103,Fashion-MNIST,30.30000000,
+az20,tekrar,ornek,8,103,MNIST,64.02139786,
+az20,tekrar,ornek,8,103,Optdigits,69.39967471,
+az20,tekrar,ornek,20,101,Fashion-MNIST,45.60000000,
+az20,tekrar,ornek,20,101,MNIST,75.99232860,
+az20,tekrar,ornek,20,101,Optdigits,85.05676176,
+az20,tekrar,ornek,20,102,Fashion-MNIST,42.30000000,
+az20,tekrar,ornek,20,102,MNIST,75.87071938,
+az20,tekrar,ornek,20,102,Optdigits,79.42123858,
+az20,tekrar,ornek,20,103,Fashion-MNIST,40.80000000,
+az20,tekrar,ornek,20,103,MNIST,76.09254122,
+az20,tekrar,ornek,20,103,Optdigits,81.35208012,
+az20,toplu,-,0,101,Fashion-MNIST,50.40000000,
+az20,toplu,-,0,101,MNIST,54.48476196,
+az20,toplu,-,0,101,Optdigits,66.02075454,
+az20,toplu,-,0,102,Fashion-MNIST,49.65000000,
+az20,toplu,-,0,102,MNIST,55.02109139,
+az20,toplu,-,0,102,Optdigits,68.76161461,
+az20,toplu,-,0,103,Fashion-MNIST,46.40000000,
+az20,toplu,-,0,103,MNIST,52.70263419,
+az20,toplu,-,0,103,Optdigits,66.98465394,
+az50,arac,merkez,8,101,Fashion-MNIST,66.40000000,Hellinger + Merkezli kosinüs
+az50,arac,merkez,8,101,MNIST,83.55224992,Hellinger + Merkezli kosinüs
+az50,arac,merkez,8,101,Optdigits,87.05095641,Hellinger + Merkezli kosinüs
+az50,arac,merkez,8,102,Fashion-MNIST,54.75000000,Merkezli kosinüs + Yerel sıra
+az50,arac,merkez,8,102,MNIST,72.59532947,Merkezli kosinüs + Yerel sıra
+az50,arac,merkez,8,102,Optdigits,87.15531276,Merkezli kosinüs + Yerel sıra
+az50,arac,merkez,8,103,Fashion-MNIST,66.10000000,Fourier + Enerji normu + Hellinger
+az50,arac,merkez,8,103,MNIST,81.42799448,Fourier + Enerji normu + Hellinger
+az50,arac,merkez,8,103,Optdigits,90.56581999,Fourier + Enerji normu + Hellinger
+az50,arac,merkez,20,101,Fashion-MNIST,68.85000000,Fourier + Merkezli kosinüs + Yerel sıra
+az50,arac,merkez,20,101,MNIST,83.19881081,Fourier + Merkezli kosinüs + Yerel sıra
+az50,arac,merkez,20,101,Optdigits,90.91582232,Fourier + Merkezli kosinüs + Yerel sıra
+az50,arac,merkez,20,102,Fashion-MNIST,65.90000000,Eşik → difüzyon + Hellinger + Yerel sıra
+az50,arac,merkez,20,102,MNIST,81.09693464,Eşik → difüzyon + Hellinger + Yerel sıra
+az50,arac,merkez,20,102,Optdigits,87.91584567,Eşik → difüzyon + Hellinger + Yerel sıra
+az50,arac,merkez,20,103,Fashion-MNIST,66.90000000,Yön histogramı + Hellinger + Merkezli kosinüs
+az50,arac,merkez,20,103,MNIST,85.00834104,Yön histogramı + Hellinger + Merkezli kosinüs
+az50,arac,merkez,20,103,Optdigits,88.88397068,Yön histogramı + Hellinger + Merkezli kosinüs
+az50,arac,ornek,8,101,Fashion-MNIST,57.75000000,FPR-V2 + Enerji normu + Merkezli kosinüs
+az50,arac,ornek,8,101,MNIST,69.75469160,FPR-V2 + Enerji normu + Merkezli kosinüs
+az50,arac,ornek,8,101,Optdigits,71.94216432,FPR-V2 + Enerji normu + Merkezli kosinüs
+az50,arac,ornek,8,102,Fashion-MNIST,58.85000000,DCT genliği + Enerji normu + Düşük frekanslı DCT
+az50,arac,ornek,8,102,MNIST,60.92981196,DCT genliği + Enerji normu + Düşük frekanslı DCT
+az50,arac,ornek,8,102,Optdigits,77.92653811,DCT genliği + Enerji normu + Düşük frekanslı DCT
+az50,arac,ornek,8,103,Fashion-MNIST,56.40000000,Fourier + Kaydır → yön histogramı + Hellinger
+az50,arac,ornek,8,103,MNIST,68.97668269,Fourier + Kaydır → yön histogramı + Hellinger
+az50,arac,ornek,8,103,Optdigits,78.68784922,Fourier + Kaydır → yön histogramı + Hellinger
+az50,arac,ornek,20,101,Fashion-MNIST,63.95000000,Enerji normu + Gradyan → Fourier + Sobel bileşenleri
+az50,arac,ornek,20,101,MNIST,80.77840215,Enerji normu + Gradyan → Fourier + Sobel bileşenleri
+az50,arac,ornek,20,101,Optdigits,88.19384912,Enerji normu + Gradyan → Fourier + Sobel bileşenleri
+az50,arac,ornek,20,102,Fashion-MNIST,65.05000000,Merkezli kosinüs + Yerel sıra
+az50,arac,ornek,20,102,MNIST,76.58460090,Merkezli kosinüs + Yerel sıra
+az50,arac,ornek,20,102,Optdigits,84.66856547,Merkezli kosinüs + Yerel sıra
+az50,arac,ornek,20,103,Fashion-MNIST,61.75000000,Merkezli kosinüs + Mutlak Laplace + Düşük frekanslı DCT
+az50,arac,ornek,20,103,MNIST,75.47268083,Merkezli kosinüs + Mutlak Laplace + Düşük frekanslı DCT
+az50,arac,ornek,20,103,Optdigits,86.53963362,Merkezli kosinüs + Mutlak Laplace + Düşük frekanslı DCT
+az50,kapi,-,0,101,Fashion-MNIST,41.70000000,
+az50,kapi,-,0,101,MNIST,16.05415256,
+az50,kapi,-,0,101,Optdigits,24.00697265,
+az50,kapi,-,0,102,Fashion-MNIST,31.55000000,
+az50,kapi,-,0,102,MNIST,29.83387855,
+az50,kapi,-,0,102,Optdigits,35.71141305,
+az50,kapi,-,0,103,Fashion-MNIST,26.50000000,
+az50,kapi,-,0,103,MNIST,14.01541722,
+az50,kapi,-,0,103,Optdigits,41.57629453,
+az50,piksel,merkez,8,101,Fashion-MNIST,66.60000000,
+az50,piksel,merkez,8,101,MNIST,79.77310742,
+az50,piksel,merkez,8,101,Optdigits,88.15933604,
+az50,piksel,merkez,8,102,Fashion-MNIST,66.70000000,
+az50,piksel,merkez,8,102,MNIST,80.17554365,
+az50,piksel,merkez,8,102,Optdigits,88.93045244,
+az50,piksel,merkez,8,103,Fashion-MNIST,64.45000000,
+az50,piksel,merkez,8,103,MNIST,78.37506192,
+az50,piksel,merkez,8,103,Optdigits,89.72343621,
+az50,piksel,merkez,20,101,Fashion-MNIST,65.90000000,
+az50,piksel,merkez,20,101,MNIST,80.45176427,
+az50,piksel,merkez,20,101,Optdigits,89.82404943,
+az50,piksel,merkez,20,102,Fashion-MNIST,68.90000000,
+az50,piksel,merkez,20,102,MNIST,82.29222352,
+az50,piksel,merkez,20,102,Optdigits,88.13905620,
+az50,piksel,merkez,20,103,Fashion-MNIST,65.55000000,
+az50,piksel,merkez,20,103,MNIST,81.07015594,
+az50,piksel,merkez,20,103,Optdigits,90.10621625,
+az50,piksel,ornek,8,101,Fashion-MNIST,56.85000000,
+az50,piksel,ornek,8,101,MNIST,68.74458797,
+az50,piksel,ornek,8,101,Optdigits,64.86043797,
+az50,piksel,ornek,8,102,Fashion-MNIST,56.70000000,
+az50,piksel,ornek,8,102,MNIST,56.77294880,
+az50,piksel,ornek,8,102,Optdigits,70.83969899,
+az50,piksel,ornek,8,103,Fashion-MNIST,53.35000000,
+az50,piksel,ornek,8,103,MNIST,61.76845624,
+az50,piksel,ornek,8,103,Optdigits,74.95864656,
+az50,piksel,ornek,20,101,Fashion-MNIST,61.60000000,
+az50,piksel,ornek,20,101,MNIST,77.95210559,
+az50,piksel,ornek,20,101,Optdigits,84.99087174,
+az50,piksel,ornek,20,102,Fashion-MNIST,63.35000000,
+az50,piksel,ornek,20,102,MNIST,74.01933331,
+az50,piksel,ornek,20,102,Optdigits,82.43495043,
+az50,piksel,ornek,20,103,Fashion-MNIST,57.85000000,
+az50,piksel,ornek,20,103,MNIST,72.03727001,
+az50,piksel,ornek,20,103,Optdigits,85.64357753,
+az50,sirali,-,0,101,Fashion-MNIST,8.85000000,
+az50,sirali,-,0,101,MNIST,19.68375779,
+az50,sirali,-,0,101,Optdigits,2.22346734,
+az50,sirali,-,0,102,Fashion-MNIST,16.45000000,
+az50,sirali,-,0,102,MNIST,18.53878967,
+az50,sirali,-,0,102,Optdigits,0.00000000,
+az50,sirali,-,0,103,Fashion-MNIST,22.50000000,
+az50,sirali,-,0,103,MNIST,0.10050251,
+az50,sirali,-,0,103,Optdigits,0.00000000,
+az50,tekrar,ornek,8,101,Fashion-MNIST,28.35000000,
+az50,tekrar,ornek,8,101,MNIST,65.56740190,
+az50,tekrar,ornek,8,101,Optdigits,73.26903861,
+az50,tekrar,ornek,8,102,Fashion-MNIST,37.45000000,
+az50,tekrar,ornek,8,102,MNIST,55.61640670,
+az50,tekrar,ornek,8,102,Optdigits,65.28246253,
+az50,tekrar,ornek,8,103,Fashion-MNIST,37.80000000,
+az50,tekrar,ornek,8,103,MNIST,59.12115429,
+az50,tekrar,ornek,8,103,Optdigits,72.62238720,
+az50,tekrar,ornek,20,101,Fashion-MNIST,33.90000000,
+az50,tekrar,ornek,20,101,MNIST,77.36221492,
+az50,tekrar,ornek,20,101,Optdigits,80.10360928,
+az50,tekrar,ornek,20,102,Fashion-MNIST,39.10000000,
+az50,tekrar,ornek,20,102,MNIST,72.91172783,
+az50,tekrar,ornek,20,102,Optdigits,78.35676488,
+az50,tekrar,ornek,20,103,Fashion-MNIST,42.50000000,
+az50,tekrar,ornek,20,103,MNIST,74.51620067,
+az50,tekrar,ornek,20,103,Optdigits,83.74641640,
+az50,toplu,-,0,101,Fashion-MNIST,59.45000000,
+az50,toplu,-,0,101,MNIST,71.97984658,
+az50,toplu,-,0,101,Optdigits,80.88327030,
+az50,toplu,-,0,102,Fashion-MNIST,63.40000000,
+az50,toplu,-,0,102,MNIST,69.73093674,
+az50,toplu,-,0,102,Optdigits,78.92870150,
+az50,toplu,-,0,103,Fashion-MNIST,56.00000000,
+az50,toplu,-,0,103,MNIST,69.89374752,
+az50,toplu,-,0,103,Optdigits,83.74917122,
+buyuk,arac,merkez,8,101,Fashion-MNIST,73.30000000,Hellinger + Yerel sıra
+buyuk,arac,merkez,8,101,MNIST,85.55362281,Hellinger + Yerel sıra
+buyuk,arac,merkez,8,101,Optdigits,92.96442079,Hellinger + Yerel sıra
+buyuk,arac,merkez,8,102,Fashion-MNIST,72.65000000,Gradyan → Fourier + Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,8,102,MNIST,73.96444592,Gradyan → Fourier + Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,8,102,Optdigits,96.03750136,Gradyan → Fourier + Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,8,103,Fashion-MNIST,71.95000000,Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,8,103,MNIST,85.69022968,Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,8,103,Optdigits,94.36506825,Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,20,101,Fashion-MNIST,77.35000000,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,20,101,MNIST,88.46556165,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,20,101,Optdigits,94.52943923,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,20,102,Fashion-MNIST,76.30000000,Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,20,102,MNIST,89.48835788,Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,20,102,Optdigits,95.75880531,Merkezli kosinüs + Yerel sıra
+buyuk,arac,merkez,20,103,Fashion-MNIST,80.20000000,Gradyan → Fourier + Hellinger + Yerel sıra
+buyuk,arac,merkez,20,103,MNIST,86.18393694,Gradyan → Fourier + Hellinger + Yerel sıra
+buyuk,arac,merkez,20,103,Optdigits,96.09498685,Gradyan → Fourier + Hellinger + Yerel sıra
+buyuk,arac,ornek,8,101,Fashion-MNIST,67.10000000,Morfolojik sınır + Eşik → difüzyon + Kaydır → yön histogramı
+buyuk,arac,ornek,8,101,MNIST,64.61868023,Morfolojik sınır + Eşik → difüzyon + Kaydır → yön histogramı
+buyuk,arac,ornek,8,101,Optdigits,87.52614745,Morfolojik sınır + Eşik → difüzyon + Kaydır → yön histogramı
+buyuk,arac,ornek,8,102,Fashion-MNIST,54.90000000,Difüzyon + Gradyan → Fourier + Kaydır → yön histogramı
+buyuk,arac,ornek,8,102,MNIST,68.59410798,Difüzyon + Gradyan → Fourier + Kaydır → yön histogramı
+buyuk,arac,ornek,8,102,Optdigits,88.94696581,Difüzyon + Gradyan → Fourier + Kaydır → yön histogramı
+buyuk,arac,ornek,8,103,Fashion-MNIST,58.20000000,Fourier + Morfolojik sınır + Kaydır → difüzyon
+buyuk,arac,ornek,8,103,MNIST,69.46576702,Fourier + Morfolojik sınır + Kaydır → difüzyon
+buyuk,arac,ornek,8,103,Optdigits,86.56622465,Fourier + Morfolojik sınır + Kaydır → difüzyon
+buyuk,arac,ornek,20,101,Fashion-MNIST,68.70000000,Fourier + Yön histogramı + Kaydır → difüzyon
+buyuk,arac,ornek,20,101,MNIST,82.00535046,Fourier + Yön histogramı + Kaydır → difüzyon
+buyuk,arac,ornek,20,101,Optdigits,93.97234284,Fourier + Yön histogramı + Kaydır → difüzyon
+buyuk,arac,ornek,20,102,Fashion-MNIST,64.60000000,Yön histogramı + Gradyan → Fourier + Düşük frekanslı DCT
+buyuk,arac,ornek,20,102,MNIST,78.23054076,Yön histogramı + Gradyan → Fourier + Düşük frekanslı DCT
+buyuk,arac,ornek,20,102,Optdigits,93.75412056,Yön histogramı + Gradyan → Fourier + Düşük frekanslı DCT
+buyuk,arac,ornek,20,103,Fashion-MNIST,68.35000000,Fourier + Kaydır → yön histogramı + Hellinger
+buyuk,arac,ornek,20,103,MNIST,84.86906793,Fourier + Kaydır → yön histogramı + Hellinger
+buyuk,arac,ornek,20,103,Optdigits,90.80299139,Fourier + Kaydır → yön histogramı + Hellinger
+buyuk,kapi,-,0,101,Fashion-MNIST,49.40000000,
+buyuk,kapi,-,0,101,MNIST,72.53513721,
+buyuk,kapi,-,0,101,Optdigits,1.94779848,
+buyuk,kapi,-,0,102,Fashion-MNIST,49.25000000,
+buyuk,kapi,-,0,102,MNIST,72.27916826,
+buyuk,kapi,-,0,102,Optdigits,2.16907908,
+buyuk,kapi,-,0,103,Fashion-MNIST,49.50000000,
+buyuk,kapi,-,0,103,MNIST,72.24873249,
+buyuk,kapi,-,0,103,Optdigits,2.22559960,
+buyuk,piksel,merkez,8,101,Fashion-MNIST,74.10000000,
+buyuk,piksel,merkez,8,101,MNIST,87.36848851,
+buyuk,piksel,merkez,8,101,Optdigits,94.81054770,
+buyuk,piksel,merkez,8,102,Fashion-MNIST,75.75000000,
+buyuk,piksel,merkez,8,102,MNIST,87.85732477,
+buyuk,piksel,merkez,8,102,Optdigits,94.31523245,
+buyuk,piksel,merkez,8,103,Fashion-MNIST,74.60000000,
+buyuk,piksel,merkez,8,103,MNIST,87.63251852,
+buyuk,piksel,merkez,8,103,Optdigits,94.08550061,
+buyuk,piksel,merkez,20,101,Fashion-MNIST,77.25000000,
+buyuk,piksel,merkez,20,101,MNIST,91.08390122,
+buyuk,piksel,merkez,20,101,Optdigits,96.25414390,
+buyuk,piksel,merkez,20,102,Fashion-MNIST,77.85000000,
+buyuk,piksel,merkez,20,102,MNIST,90.80153767,
+buyuk,piksel,merkez,20,102,Optdigits,96.14682262,
+buyuk,piksel,merkez,20,103,Fashion-MNIST,78.10000000,
+buyuk,piksel,merkez,20,103,MNIST,91.26872868,
+buyuk,piksel,merkez,20,103,Optdigits,96.53428740,
+buyuk,piksel,ornek,8,101,Fashion-MNIST,59.05000000,
+buyuk,piksel,ornek,8,101,MNIST,49.70000068,
+buyuk,piksel,ornek,8,101,Optdigits,86.89774478,
+buyuk,piksel,ornek,8,102,Fashion-MNIST,50.75000000,
+buyuk,piksel,ornek,8,102,MNIST,57.77576680,
+buyuk,piksel,ornek,8,102,Optdigits,85.68514887,
+buyuk,piksel,ornek,8,103,Fashion-MNIST,53.55000000,
+buyuk,piksel,ornek,8,103,MNIST,57.48250841,
+buyuk,piksel,ornek,8,103,Optdigits,86.46218736,
+buyuk,piksel,ornek,20,101,Fashion-MNIST,63.25000000,
+buyuk,piksel,ornek,20,101,MNIST,69.59289600,
+buyuk,piksel,ornek,20,101,Optdigits,90.17639414,
+buyuk,piksel,ornek,20,102,Fashion-MNIST,60.30000000,
+buyuk,piksel,ornek,20,102,MNIST,68.75758303,
+buyuk,piksel,ornek,20,102,Optdigits,91.78183997,
+buyuk,piksel,ornek,20,103,Fashion-MNIST,60.10000000,
+buyuk,piksel,ornek,20,103,MNIST,73.03910405,
+buyuk,piksel,ornek,20,103,Optdigits,89.37641437,
+buyuk,sirali,-,0,101,Fashion-MNIST,20.00000000,
+buyuk,sirali,-,0,101,MNIST,0.00000000,
+buyuk,sirali,-,0,101,Optdigits,0.00000000,
+buyuk,sirali,-,0,102,Fashion-MNIST,0.00000000,
+buyuk,sirali,-,0,102,MNIST,20.00000000,
+buyuk,sirali,-,0,102,Optdigits,0.00000000,
+buyuk,sirali,-,0,103,Fashion-MNIST,20.00000000,
+buyuk,sirali,-,0,103,MNIST,0.00000000,
+buyuk,sirali,-,0,103,Optdigits,0.00000000,
+buyuk,tekrar,ornek,8,101,Fashion-MNIST,27.40000000,
+buyuk,tekrar,ornek,8,101,MNIST,57.00527819,
+buyuk,tekrar,ornek,8,101,Optdigits,42.06217024,
+buyuk,tekrar,ornek,8,102,Fashion-MNIST,19.55000000,
+buyuk,tekrar,ornek,8,102,MNIST,47.54616266,
+buyuk,tekrar,ornek,8,102,Optdigits,19.50000000,
+buyuk,tekrar,ornek,8,103,Fashion-MNIST,29.75000000,
+buyuk,tekrar,ornek,8,103,MNIST,58.63122338,
+buyuk,tekrar,ornek,8,103,Optdigits,7.21946740,
+buyuk,tekrar,ornek,20,101,Fashion-MNIST,35.90000000,
+buyuk,tekrar,ornek,20,101,MNIST,71.09861569,
+buyuk,tekrar,ornek,20,101,Optdigits,20.05555556,
+buyuk,tekrar,ornek,20,102,Fashion-MNIST,26.00000000,
+buyuk,tekrar,ornek,20,102,MNIST,62.42744956,
+buyuk,tekrar,ornek,20,102,Optdigits,56.90583804,
+buyuk,tekrar,ornek,20,103,Fashion-MNIST,34.75000000,
+buyuk,tekrar,ornek,20,103,MNIST,71.47705140,
+buyuk,tekrar,ornek,20,103,Optdigits,55.06210798,
+buyuk,toplu,-,0,101,Fashion-MNIST,83.60000000,
+buyuk,toplu,-,0,101,MNIST,93.63800527,
+buyuk,toplu,-,0,101,Optdigits,95.54783583,
+buyuk,toplu,-,0,102,Fashion-MNIST,83.65000000,
+buyuk,toplu,-,0,102,MNIST,93.81249168,
+buyuk,toplu,-,0,102,Optdigits,93.86950398,
+buyuk,toplu,-,0,103,Fashion-MNIST,83.50000000,
+buyuk,toplu,-,0,103,MNIST,94.39891146,
+buyuk,toplu,-,0,103,Optdigits,96.04737669,
+gurultu,arac,merkez,8,101,Fashion-MNIST,53.70000000,Yatay simetri farkı + Hellinger + Yerel sıra
+gurultu,arac,merkez,8,101,MNIST,70.61092482,Yatay simetri farkı + Hellinger + Yerel sıra
+gurultu,arac,merkez,8,101,Optdigits,87.19886072,Yatay simetri farkı + Hellinger + Yerel sıra
+gurultu,arac,merkez,8,102,Fashion-MNIST,58.70000000,Hellinger + Yerel sıra
+gurultu,arac,merkez,8,102,MNIST,68.81601072,Hellinger + Yerel sıra
+gurultu,arac,merkez,8,102,Optdigits,83.30232214,Hellinger + Yerel sıra
+gurultu,arac,merkez,8,103,Fashion-MNIST,58.95000000,Hellinger + Yerel sıra
+gurultu,arac,merkez,8,103,MNIST,68.30348835,Hellinger + Yerel sıra
+gurultu,arac,merkez,8,103,Optdigits,83.30985510,Hellinger + Yerel sıra
+gurultu,arac,merkez,20,101,Fashion-MNIST,59.65000000,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+gurultu,arac,merkez,20,101,MNIST,81.95635586,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+gurultu,arac,merkez,20,101,Optdigits,91.45456880,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+gurultu,arac,merkez,20,102,Fashion-MNIST,65.80000000,Merkezli kosinüs + Yerel sıra
+gurultu,arac,merkez,20,102,MNIST,82.97396586,Merkezli kosinüs + Yerel sıra
+gurultu,arac,merkez,20,102,Optdigits,92.40799365,Merkezli kosinüs + Yerel sıra
+gurultu,arac,merkez,20,103,Fashion-MNIST,66.00000000,Merkezli kosinüs + Yerel sıra
+gurultu,arac,merkez,20,103,MNIST,84.81193945,Merkezli kosinüs + Yerel sıra
+gurultu,arac,merkez,20,103,Optdigits,91.12782680,Merkezli kosinüs + Yerel sıra
+gurultu,arac,ornek,8,101,Fashion-MNIST,57.70000000,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+gurultu,arac,ornek,8,101,MNIST,53.26689036,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+gurultu,arac,ornek,8,101,Optdigits,78.23674340,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+gurultu,arac,ornek,8,102,Fashion-MNIST,51.55000000,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+gurultu,arac,ornek,8,102,MNIST,51.01986935,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+gurultu,arac,ornek,8,102,Optdigits,79.46322236,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+gurultu,arac,ornek,8,103,Fashion-MNIST,49.80000000,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+gurultu,arac,ornek,8,103,MNIST,59.09313575,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+gurultu,arac,ornek,8,103,Optdigits,83.57786649,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+gurultu,arac,ornek,20,101,Fashion-MNIST,61.40000000,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+gurultu,arac,ornek,20,101,MNIST,70.15284553,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+gurultu,arac,ornek,20,101,Optdigits,85.50951736,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+gurultu,arac,ornek,20,102,Fashion-MNIST,57.75000000,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+gurultu,arac,ornek,20,102,MNIST,60.29680936,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+gurultu,arac,ornek,20,102,Optdigits,82.98272400,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+gurultu,arac,ornek,20,103,Fashion-MNIST,56.40000000,Kaydır → yön histogramı + Hellinger + Yerel sıra
+gurultu,arac,ornek,20,103,MNIST,48.07279305,Kaydır → yön histogramı + Hellinger + Yerel sıra
+gurultu,arac,ornek,20,103,Optdigits,69.01642776,Kaydır → yön histogramı + Hellinger + Yerel sıra
+gurultu,kapi,-,0,101,Fashion-MNIST,56.55000000,
+gurultu,kapi,-,0,101,MNIST,70.59782754,
+gurultu,kapi,-,0,101,Optdigits,75.56128309,
+gurultu,kapi,-,0,102,Fashion-MNIST,58.65000000,
+gurultu,kapi,-,0,102,MNIST,70.32984104,
+gurultu,kapi,-,0,102,Optdigits,70.28967643,
+gurultu,kapi,-,0,103,Fashion-MNIST,57.05000000,
+gurultu,kapi,-,0,103,MNIST,68.47278434,
+gurultu,kapi,-,0,103,Optdigits,75.03304229,
+gurultu,piksel,merkez,8,101,Fashion-MNIST,67.10000000,
+gurultu,piksel,merkez,8,101,MNIST,79.54285202,
+gurultu,piksel,merkez,8,101,Optdigits,92.46733903,
+gurultu,piksel,merkez,8,102,Fashion-MNIST,68.70000000,
+gurultu,piksel,merkez,8,102,MNIST,80.10002245,
+gurultu,piksel,merkez,8,102,Optdigits,92.35804112,
+gurultu,piksel,merkez,8,103,Fashion-MNIST,66.70000000,
+gurultu,piksel,merkez,8,103,MNIST,81.46914237,
+gurultu,piksel,merkez,8,103,Optdigits,92.23946709,
+gurultu,piksel,merkez,20,101,Fashion-MNIST,71.50000000,
+gurultu,piksel,merkez,20,101,MNIST,84.19234928,
+gurultu,piksel,merkez,20,101,Optdigits,94.31477331,
+gurultu,piksel,merkez,20,102,Fashion-MNIST,69.75000000,
+gurultu,piksel,merkez,20,102,MNIST,82.62566547,
+gurultu,piksel,merkez,20,102,Optdigits,93.97489533,
+gurultu,piksel,merkez,20,103,Fashion-MNIST,68.60000000,
+gurultu,piksel,merkez,20,103,MNIST,84.25622586,
+gurultu,piksel,merkez,20,103,Optdigits,93.57897932,
+gurultu,piksel,ornek,8,101,Fashion-MNIST,58.35000000,
+gurultu,piksel,ornek,8,101,MNIST,53.05054451,
+gurultu,piksel,ornek,8,101,Optdigits,69.53242751,
+gurultu,piksel,ornek,8,102,Fashion-MNIST,54.35000000,
+gurultu,piksel,ornek,8,102,MNIST,53.89133929,
+gurultu,piksel,ornek,8,102,Optdigits,68.12774898,
+gurultu,piksel,ornek,8,103,Fashion-MNIST,52.90000000,
+gurultu,piksel,ornek,8,103,MNIST,56.52777710,
+gurultu,piksel,ornek,8,103,Optdigits,71.09283124,
+gurultu,piksel,ornek,20,101,Fashion-MNIST,61.55000000,
+gurultu,piksel,ornek,20,101,MNIST,66.53911111,
+gurultu,piksel,ornek,20,101,Optdigits,79.29840781,
+gurultu,piksel,ornek,20,102,Fashion-MNIST,60.40000000,
+gurultu,piksel,ornek,20,102,MNIST,65.31037363,
+gurultu,piksel,ornek,20,102,Optdigits,81.61262082,
+gurultu,piksel,ornek,20,103,Fashion-MNIST,58.55000000,
+gurultu,piksel,ornek,20,103,MNIST,70.49630762,
+gurultu,piksel,ornek,20,103,Optdigits,78.57093275,
+gurultu,sirali,-,0,101,Fashion-MNIST,20.00000000,
+gurultu,sirali,-,0,101,MNIST,0.00000000,
+gurultu,sirali,-,0,101,Optdigits,0.00000000,
+gurultu,sirali,-,0,102,Fashion-MNIST,20.00000000,
+gurultu,sirali,-,0,102,MNIST,0.00000000,
+gurultu,sirali,-,0,102,Optdigits,0.00000000,
+gurultu,sirali,-,0,103,Fashion-MNIST,20.00000000,
+gurultu,sirali,-,0,103,MNIST,0.00000000,
+gurultu,sirali,-,0,103,Optdigits,0.00000000,
+gurultu,tekrar,ornek,8,101,Fashion-MNIST,25.60000000,
+gurultu,tekrar,ornek,8,101,MNIST,14.73401837,
+gurultu,tekrar,ornek,8,101,Optdigits,59.06948530,
+gurultu,tekrar,ornek,8,102,Fashion-MNIST,24.85000000,
+gurultu,tekrar,ornek,8,102,MNIST,13.28827785,
+gurultu,tekrar,ornek,8,102,Optdigits,54.76408149,
+gurultu,tekrar,ornek,8,103,Fashion-MNIST,26.65000000,
+gurultu,tekrar,ornek,8,103,MNIST,33.34376743,
+gurultu,tekrar,ornek,8,103,Optdigits,55.13542202,
+gurultu,tekrar,ornek,20,101,Fashion-MNIST,26.80000000,
+gurultu,tekrar,ornek,20,101,MNIST,22.81415268,
+gurultu,tekrar,ornek,20,101,Optdigits,61.57964857,
+gurultu,tekrar,ornek,20,102,Fashion-MNIST,30.95000000,
+gurultu,tekrar,ornek,20,102,MNIST,26.79366158,
+gurultu,tekrar,ornek,20,102,Optdigits,68.74446312,
+gurultu,tekrar,ornek,20,103,Fashion-MNIST,30.80000000,
+gurultu,tekrar,ornek,20,103,MNIST,32.86880467,
+gurultu,tekrar,ornek,20,103,Optdigits,62.84053945,
+gurultu,toplu,-,0,101,Fashion-MNIST,63.70000000,
+gurultu,toplu,-,0,101,MNIST,40.69416523,
+gurultu,toplu,-,0,101,Optdigits,77.12349224,
+gurultu,toplu,-,0,102,Fashion-MNIST,64.75000000,
+gurultu,toplu,-,0,102,MNIST,46.55316138,
+gurultu,toplu,-,0,102,Optdigits,82.26254066,
+gurultu,toplu,-,0,103,Fashion-MNIST,63.25000000,
+gurultu,toplu,-,0,103,MNIST,43.97183326,
+gurultu,toplu,-,0,103,Optdigits,78.31131811,
+kayma,arac,merkez,8,101,Fashion-MNIST,29.95000000,Yatay simetri farkı + Hellinger + Yerel sıra
+kayma,arac,merkez,8,101,MNIST,31.99333113,Yatay simetri farkı + Hellinger + Yerel sıra
+kayma,arac,merkez,8,101,Optdigits,36.30374625,Yatay simetri farkı + Hellinger + Yerel sıra
+kayma,arac,merkez,8,102,Fashion-MNIST,29.50000000,Hellinger + Yerel sıra
+kayma,arac,merkez,8,102,MNIST,37.41216362,Hellinger + Yerel sıra
+kayma,arac,merkez,8,102,Optdigits,48.20201242,Hellinger + Yerel sıra
+kayma,arac,merkez,8,103,Fashion-MNIST,30.50000000,Hellinger + Yerel sıra
+kayma,arac,merkez,8,103,MNIST,33.37573680,Hellinger + Yerel sıra
+kayma,arac,merkez,8,103,Optdigits,47.47501206,Hellinger + Yerel sıra
+kayma,arac,merkez,20,101,Fashion-MNIST,35.30000000,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+kayma,arac,merkez,20,101,MNIST,31.47348998,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+kayma,arac,merkez,20,101,Optdigits,40.77546653,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+kayma,arac,merkez,20,102,Fashion-MNIST,32.40000000,Merkezli kosinüs + Yerel sıra
+kayma,arac,merkez,20,102,MNIST,24.72156636,Merkezli kosinüs + Yerel sıra
+kayma,arac,merkez,20,102,Optdigits,53.51500366,Merkezli kosinüs + Yerel sıra
+kayma,arac,merkez,20,103,Fashion-MNIST,31.75000000,Merkezli kosinüs + Yerel sıra
+kayma,arac,merkez,20,103,MNIST,26.75828135,Merkezli kosinüs + Yerel sıra
+kayma,arac,merkez,20,103,Optdigits,52.33594030,Merkezli kosinüs + Yerel sıra
+kayma,arac,ornek,8,101,Fashion-MNIST,60.40000000,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+kayma,arac,ornek,8,101,MNIST,56.21585746,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+kayma,arac,ornek,8,101,Optdigits,80.91008700,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+kayma,arac,ornek,8,102,Fashion-MNIST,40.30000000,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+kayma,arac,ornek,8,102,MNIST,38.57737837,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+kayma,arac,ornek,8,102,Optdigits,51.84031377,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+kayma,arac,ornek,8,103,Fashion-MNIST,54.85000000,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+kayma,arac,ornek,8,103,MNIST,61.49315486,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+kayma,arac,ornek,8,103,Optdigits,76.63904064,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+kayma,arac,ornek,20,101,Fashion-MNIST,44.45000000,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+kayma,arac,ornek,20,101,MNIST,47.11933553,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+kayma,arac,ornek,20,101,Optdigits,55.14926616,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+kayma,arac,ornek,20,102,Fashion-MNIST,50.60000000,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+kayma,arac,ornek,20,102,MNIST,50.83272577,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+kayma,arac,ornek,20,102,Optdigits,56.13865154,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+kayma,arac,ornek,20,103,Fashion-MNIST,52.40000000,Kaydır → yön histogramı + Hellinger + Yerel sıra
+kayma,arac,ornek,20,103,MNIST,43.80786439,Kaydır → yön histogramı + Hellinger + Yerel sıra
+kayma,arac,ornek,20,103,Optdigits,58.00256805,Kaydır → yön histogramı + Hellinger + Yerel sıra
+kayma,kapi,-,0,101,Fashion-MNIST,35.55000000,
+kayma,kapi,-,0,101,MNIST,26.68017442,
+kayma,kapi,-,0,101,Optdigits,39.32794820,
+kayma,kapi,-,0,102,Fashion-MNIST,40.90000000,
+kayma,kapi,-,0,102,MNIST,23.39865112,
+kayma,kapi,-,0,102,Optdigits,15.81166830,
+kayma,kapi,-,0,103,Fashion-MNIST,37.00000000,
+kayma,kapi,-,0,103,MNIST,23.11350924,
+kayma,kapi,-,0,103,Optdigits,25.33361348,
+kayma,piksel,merkez,8,101,Fashion-MNIST,41.50000000,
+kayma,piksel,merkez,8,101,MNIST,28.77549941,
+kayma,piksel,merkez,8,101,Optdigits,45.99922958,
+kayma,piksel,merkez,8,102,Fashion-MNIST,42.65000000,
+kayma,piksel,merkez,8,102,MNIST,27.88357774,
+kayma,piksel,merkez,8,102,Optdigits,47.10145367,
+kayma,piksel,merkez,8,103,Fashion-MNIST,41.25000000,
+kayma,piksel,merkez,8,103,MNIST,27.42224083,
+kayma,piksel,merkez,8,103,Optdigits,45.84227483,
+kayma,piksel,merkez,20,101,Fashion-MNIST,40.40000000,
+kayma,piksel,merkez,20,101,MNIST,28.19294103,
+kayma,piksel,merkez,20,101,Optdigits,49.10283887,
+kayma,piksel,merkez,20,102,Fashion-MNIST,41.30000000,
+kayma,piksel,merkez,20,102,MNIST,27.00303379,
+kayma,piksel,merkez,20,102,Optdigits,50.27540427,
+kayma,piksel,merkez,20,103,Fashion-MNIST,41.25000000,
+kayma,piksel,merkez,20,103,MNIST,28.32948982,
+kayma,piksel,merkez,20,103,Optdigits,49.41786898,
+kayma,piksel,ornek,8,101,Fashion-MNIST,36.30000000,
+kayma,piksel,ornek,8,101,MNIST,13.91253252,
+kayma,piksel,ornek,8,101,Optdigits,34.01047455,
+kayma,piksel,ornek,8,102,Fashion-MNIST,41.05000000,
+kayma,piksel,ornek,8,102,MNIST,22.18949872,
+kayma,piksel,ornek,8,102,Optdigits,38.13406795,
+kayma,piksel,ornek,8,103,Fashion-MNIST,42.50000000,
+kayma,piksel,ornek,8,103,MNIST,17.34176521,
+kayma,piksel,ornek,8,103,Optdigits,18.18603602,
+kayma,piksel,ornek,20,101,Fashion-MNIST,37.05000000,
+kayma,piksel,ornek,20,101,MNIST,21.62861003,
+kayma,piksel,ornek,20,101,Optdigits,38.02225646,
+kayma,piksel,ornek,20,102,Fashion-MNIST,45.45000000,
+kayma,piksel,ornek,20,102,MNIST,17.56596650,
+kayma,piksel,ornek,20,102,Optdigits,41.83997136,
+kayma,piksel,ornek,20,103,Fashion-MNIST,44.40000000,
+kayma,piksel,ornek,20,103,MNIST,16.01995747,
+kayma,piksel,ornek,20,103,Optdigits,29.27194907,
+kayma,sirali,-,0,101,Fashion-MNIST,20.00000000,
+kayma,sirali,-,0,101,MNIST,0.00000000,
+kayma,sirali,-,0,101,Optdigits,0.00000000,
+kayma,sirali,-,0,102,Fashion-MNIST,20.00000000,
+kayma,sirali,-,0,102,MNIST,0.00000000,
+kayma,sirali,-,0,102,Optdigits,0.00000000,
+kayma,sirali,-,0,103,Fashion-MNIST,20.00000000,
+kayma,sirali,-,0,103,MNIST,0.00000000,
+kayma,sirali,-,0,103,Optdigits,0.00000000,
+kayma,tekrar,ornek,8,101,Fashion-MNIST,19.95000000,
+kayma,tekrar,ornek,8,101,MNIST,14.78133212,
+kayma,tekrar,ornek,8,101,Optdigits,24.16178737,
+kayma,tekrar,ornek,8,102,Fashion-MNIST,20.20000000,
+kayma,tekrar,ornek,8,102,MNIST,15.30608623,
+kayma,tekrar,ornek,8,102,Optdigits,20.46604722,
+kayma,tekrar,ornek,8,103,Fashion-MNIST,20.40000000,
+kayma,tekrar,ornek,8,103,MNIST,23.64601668,
+kayma,tekrar,ornek,8,103,Optdigits,14.27923301,
+kayma,tekrar,ornek,20,101,Fashion-MNIST,20.25000000,
+kayma,tekrar,ornek,20,101,MNIST,20.40113523,
+kayma,tekrar,ornek,20,101,Optdigits,21.87161289,
+kayma,tekrar,ornek,20,102,Fashion-MNIST,26.05000000,
+kayma,tekrar,ornek,20,102,MNIST,22.06189374,
+kayma,tekrar,ornek,20,102,Optdigits,20.82526342,
+kayma,tekrar,ornek,20,103,Fashion-MNIST,25.00000000,
+kayma,tekrar,ornek,20,103,MNIST,23.06837474,
+kayma,tekrar,ornek,20,103,Optdigits,21.16669779,
+kayma,toplu,-,0,101,Fashion-MNIST,33.50000000,
+kayma,toplu,-,0,101,MNIST,35.43168911,
+kayma,toplu,-,0,101,Optdigits,28.69755335,
+kayma,toplu,-,0,102,Fashion-MNIST,30.35000000,
+kayma,toplu,-,0,102,MNIST,37.64341418,
+kayma,toplu,-,0,102,Optdigits,38.48898850,
+kayma,toplu,-,0,103,Fashion-MNIST,31.20000000,
+kayma,toplu,-,0,103,MNIST,38.38745731,
+kayma,toplu,-,0,103,Optdigits,36.11609936,
+parlak,arac,merkez,8,101,Fashion-MNIST,53.00000000,Yatay simetri farkı + Hellinger + Yerel sıra
+parlak,arac,merkez,8,101,MNIST,18.67293101,Yatay simetri farkı + Hellinger + Yerel sıra
+parlak,arac,merkez,8,101,Optdigits,82.23272790,Yatay simetri farkı + Hellinger + Yerel sıra
+parlak,arac,merkez,8,102,Fashion-MNIST,44.70000000,Hellinger + Yerel sıra
+parlak,arac,merkez,8,102,MNIST,0.00000000,Hellinger + Yerel sıra
+parlak,arac,merkez,8,102,Optdigits,22.17666651,Hellinger + Yerel sıra
+parlak,arac,merkez,8,103,Fashion-MNIST,45.60000000,Hellinger + Yerel sıra
+parlak,arac,merkez,8,103,MNIST,0.00000000,Hellinger + Yerel sıra
+parlak,arac,merkez,8,103,Optdigits,23.56509626,Hellinger + Yerel sıra
+parlak,arac,merkez,20,101,Fashion-MNIST,75.30000000,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+parlak,arac,merkez,20,101,MNIST,90.54459406,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+parlak,arac,merkez,20,101,Optdigits,93.03550139,Yatay simetri farkı + Merkezli kosinüs + Yerel sıra
+parlak,arac,merkez,20,102,Fashion-MNIST,72.75000000,Merkezli kosinüs + Yerel sıra
+parlak,arac,merkez,20,102,MNIST,90.64607601,Merkezli kosinüs + Yerel sıra
+parlak,arac,merkez,20,102,Optdigits,95.43382982,Merkezli kosinüs + Yerel sıra
+parlak,arac,merkez,20,103,Fashion-MNIST,72.65000000,Merkezli kosinüs + Yerel sıra
+parlak,arac,merkez,20,103,MNIST,90.86298605,Merkezli kosinüs + Yerel sıra
+parlak,arac,merkez,20,103,Optdigits,95.26107765,Merkezli kosinüs + Yerel sıra
+parlak,arac,ornek,8,101,Fashion-MNIST,51.05000000,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+parlak,arac,ornek,8,101,MNIST,2.98743466,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+parlak,arac,ornek,8,101,Optdigits,25.16828532,Kütle merkezine kaydır + Gradyan → Fourier + Hellinger
+parlak,arac,ornek,8,102,Fashion-MNIST,58.40000000,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+parlak,arac,ornek,8,102,MNIST,52.33432872,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+parlak,arac,ornek,8,102,Optdigits,67.75759910,DCT genliği + Gradyan → Fourier + Düşük frekanslı DCT
+parlak,arac,ornek,8,103,Fashion-MNIST,52.30000000,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+parlak,arac,ornek,8,103,MNIST,52.75161040,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+parlak,arac,ornek,8,103,Optdigits,71.05235716,Kütle merkezine kaydır + Gradyan → Fourier + Yerel kontrast
+parlak,arac,ornek,20,101,Fashion-MNIST,57.95000000,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+parlak,arac,ornek,20,101,MNIST,53.45679708,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+parlak,arac,ornek,20,101,Optdigits,65.47978242,Difüzyon + Difüzyon → Laplace + Gradyan → Fourier
+parlak,arac,ornek,20,102,Fashion-MNIST,65.10000000,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+parlak,arac,ornek,20,102,MNIST,74.36139341,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+parlak,arac,ornek,20,102,Optdigits,88.05114317,Gradyan → Fourier + Düşük frekanslı DCT + Yerel sıra
+parlak,arac,ornek,20,103,Fashion-MNIST,56.75000000,Kaydır → yön histogramı + Hellinger + Yerel sıra
+parlak,arac,ornek,20,103,MNIST,18.62734580,Kaydır → yön histogramı + Hellinger + Yerel sıra
+parlak,arac,ornek,20,103,Optdigits,56.14907161,Kaydır → yön histogramı + Hellinger + Yerel sıra
+parlak,kapi,-,0,101,Fashion-MNIST,62.70000000,
+parlak,kapi,-,0,101,MNIST,35.90308573,
+parlak,kapi,-,0,101,Optdigits,60.87436771,
+parlak,kapi,-,0,102,Fashion-MNIST,65.75000000,
+parlak,kapi,-,0,102,MNIST,8.23142723,
+parlak,kapi,-,0,102,Optdigits,51.73470452,
+parlak,kapi,-,0,103,Fashion-MNIST,53.45000000,
+parlak,kapi,-,0,103,MNIST,19.01254829,
+parlak,kapi,-,0,103,Optdigits,46.49567322,
+parlak,piksel,merkez,8,101,Fashion-MNIST,50.95000000,
+parlak,piksel,merkez,8,101,MNIST,32.86704133,
+parlak,piksel,merkez,8,101,Optdigits,81.25390266,
+parlak,piksel,merkez,8,102,Fashion-MNIST,51.65000000,
+parlak,piksel,merkez,8,102,MNIST,31.43239802,
+parlak,piksel,merkez,8,102,Optdigits,80.75576256,
+parlak,piksel,merkez,8,103,Fashion-MNIST,50.85000000,
+parlak,piksel,merkez,8,103,MNIST,30.96775864,
+parlak,piksel,merkez,8,103,Optdigits,81.14281490,
+parlak,piksel,merkez,20,101,Fashion-MNIST,53.65000000,
+parlak,piksel,merkez,20,101,MNIST,40.48578495,
+parlak,piksel,merkez,20,101,Optdigits,85.72306268,
+parlak,piksel,merkez,20,102,Fashion-MNIST,51.80000000,
+parlak,piksel,merkez,20,102,MNIST,42.91673320,
+parlak,piksel,merkez,20,102,Optdigits,85.10632519,
+parlak,piksel,merkez,20,103,Fashion-MNIST,50.70000000,
+parlak,piksel,merkez,20,103,MNIST,43.98711189,
+parlak,piksel,merkez,20,103,Optdigits,84.98903519,
+parlak,piksel,ornek,8,101,Fashion-MNIST,47.40000000,
+parlak,piksel,ornek,8,101,MNIST,16.69041358,
+parlak,piksel,ornek,8,101,Optdigits,49.38707569,
+parlak,piksel,ornek,8,102,Fashion-MNIST,48.10000000,
+parlak,piksel,ornek,8,102,MNIST,24.81511525,
+parlak,piksel,ornek,8,102,Optdigits,50.92213351,
+parlak,piksel,ornek,8,103,Fashion-MNIST,44.90000000,
+parlak,piksel,ornek,8,103,MNIST,12.50918886,
+parlak,piksel,ornek,8,103,Optdigits,51.03725234,
+parlak,piksel,ornek,20,101,Fashion-MNIST,51.50000000,
+parlak,piksel,ornek,20,101,MNIST,20.75516322,
+parlak,piksel,ornek,20,101,Optdigits,68.87285023,
+parlak,piksel,ornek,20,102,Fashion-MNIST,48.30000000,
+parlak,piksel,ornek,20,102,MNIST,28.15248580,
+parlak,piksel,ornek,20,102,Optdigits,70.77159889,
+parlak,piksel,ornek,20,103,Fashion-MNIST,48.20000000,
+parlak,piksel,ornek,20,103,MNIST,18.63479259,
+parlak,piksel,ornek,20,103,Optdigits,61.67777155,
+parlak,sirali,-,0,101,Fashion-MNIST,20.00000000,
+parlak,sirali,-,0,101,MNIST,0.00000000,
+parlak,sirali,-,0,101,Optdigits,0.00000000,
+parlak,sirali,-,0,102,Fashion-MNIST,20.00000000,
+parlak,sirali,-,0,102,MNIST,0.00000000,
+parlak,sirali,-,0,102,Optdigits,0.00000000,
+parlak,sirali,-,0,103,Fashion-MNIST,20.00000000,
+parlak,sirali,-,0,103,MNIST,0.00000000,
+parlak,sirali,-,0,103,Optdigits,0.00000000,
+parlak,tekrar,ornek,8,101,Fashion-MNIST,20.00000000,
+parlak,tekrar,ornek,8,101,MNIST,0.00000000,
+parlak,tekrar,ornek,8,101,Optdigits,13.02124481,
+parlak,tekrar,ornek,8,102,Fashion-MNIST,20.45000000,
+parlak,tekrar,ornek,8,102,MNIST,0.00000000,
+parlak,tekrar,ornek,8,102,Optdigits,11.62535992,
+parlak,tekrar,ornek,8,103,Fashion-MNIST,20.00000000,
+parlak,tekrar,ornek,8,103,MNIST,0.00000000,
+parlak,tekrar,ornek,8,103,Optdigits,14.78106177,
+parlak,tekrar,ornek,20,101,Fashion-MNIST,20.00000000,
+parlak,tekrar,ornek,20,101,MNIST,0.00000000,
+parlak,tekrar,ornek,20,101,Optdigits,6.34986226,
+parlak,tekrar,ornek,20,102,Fashion-MNIST,20.00000000,
+parlak,tekrar,ornek,20,102,MNIST,0.00000000,
+parlak,tekrar,ornek,20,102,Optdigits,24.46919114,
+parlak,tekrar,ornek,20,103,Fashion-MNIST,20.00000000,
+parlak,tekrar,ornek,20,103,MNIST,0.00000000,
+parlak,tekrar,ornek,20,103,Optdigits,13.24743584,
+parlak,toplu,-,0,101,Fashion-MNIST,36.65000000,
+parlak,toplu,-,0,101,MNIST,0.00000000,
+parlak,toplu,-,0,101,Optdigits,24.99733856,
+parlak,toplu,-,0,102,Fashion-MNIST,45.15000000,
+parlak,toplu,-,0,102,MNIST,0.00000000,
+parlak,toplu,-,0,102,Optdigits,41.47160355,
+parlak,toplu,-,0,103,Fashion-MNIST,41.65000000,
+parlak,toplu,-,0,103,MNIST,0.00000000,
+parlak,toplu,-,0,103,Optdigits,29.47582917,

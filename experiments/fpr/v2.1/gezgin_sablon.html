@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Görev yönlendirme · R matrisleri</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f3f6f8;color:#142f42;font:15px/1.48 system-ui,sans-serif}main{max-width:1350px;margin:auto;padding:clamp(15px,4vw,44px)}
+header,.legend,.tool{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.tag{font-size:12px;letter-spacing:.12em;font-weight:750;color:#07665a}h1{margin:8px 0 0;letter-spacing:-.035em;font-size:clamp(25px,3vw,36px)}
+p{margin:6px 0 20px;max-width:920px;color:#425d6e}section{background:white;border:1px solid #d7e2e7;border-radius:12px;padding:clamp(12px,2.3vw,26px)}
+select,button{border:1px solid #bdcdd4;border-radius:7px;padding:9px 12px;color:inherit;font:inherit;background:#fff;max-width:100%;width:100%;cursor:pointer}button{background:#065f58;color:white;width:auto;border:0}label{min-width:0;flex:1 1 185px;font-size:14px}select{display:block;margin-top:5px}
+label:nth-of-type(2){flex:2 1 280px}.legend{font-size:13px;color:#425d6e;margin:18px 0 12px}.band{display:inline-block;vertical-align:middle;margin:0 6px;width:100px;height:11px;border-radius:3px;background:linear-gradient(90deg,#ebf3f4,#005c58)}
+.scroll{overflow:auto;max-height:67vh;max-width:100%;border:1px solid #e4eaf0}
+table{border-spacing:0;text-align:center;width:100%;font-size:12.5px;font-variant-numeric:tabular-nums}
+td,th{padding:9px 5px;min-width:54px;border-right:1px solid white;border-bottom:1px solid white}
+th{color:white;background:#153448;position:sticky;top:0;z-index:1}th:first-child{left:0;z-index:3}
+tbody th{top:auto}td:not(.val){background:#f5f7f8}td.val:hover{outline:2px solid #da8a23;outline-offset:-2px}
+.info{margin-top:14px;display:flex;gap:20px;flex-wrap:wrap;font-variant-numeric:tabular-nums}.info b{color:#00665d}
+footer{margin:14px 0;font-size:13px;color:#476170}
+</style></head>
+<body><main>
+<header><div><div class="tag">SÜREKLİ ÖĞRENME &nbsp; / &nbsp; PARAMETRE İZOLASYONU</div><h1>Doğru uzmanı seçme oranı</h1></div><button id="save">Matrisi CSV olarak al</button></header>
+<p>Her satır bir görevin eklendiği anı, her sütun test edilen görevi gösterir. Köşegen yeni görevin doğruluğudur. Boş hücrelerde görev henüz gelmemiştir.</p>
+<section><div class="tool">
+<label>Senaryo<select id="sc"></select></label>
+<label>Yöntem ve görev başına referans<select id="met"></select></label>
+<label>Gösterim<select id="kind"><option value="ortalama">Üç tohumun ortalaması</option><option value="ss">Standart sapma</option><option value="101">Tohum 101</option><option value="102">Tohum 102</option><option value="103">Tohum 103</option></select></label>
+</div>
+<div class="legend"><span id="units"></span><span>0 <span class="band"></span>100</span></div>
+<div class="scroll"><table id="matrix" aria-label="Görev atama yüzdeleri"></table></div>
+<div class="info" id="info" aria-live="polite"></div></section>
+<footer id="note"></footer>
+</main>
+<script>
+const d=MATRIS_VERILERI,scNames=KOSUL_LISTESI;
+const el=id=>document.getElementById(id),sel=el('sc'),method=el('met'),mode=el('kind');
+const fmt=x=>x.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2});
+function sq(z){const c=[235-235*z,243-151*z,244-156*z].map(Math.round);return 'rgb('+c.join(',')+')'}
+function options(e,a){e.replaceChildren();for(const [v,s] of a)e.add(new Option(s,v))}
+function change(){
+ const old=method.value,items=Object.keys(d[sel.value]);
+ options(method,items.map(i=>[i,i]));
+ const primary=items.find(i=>i==='Operatör seçimi · Örnek × 8');
+ method.value=items.includes(old)?old:primary||items[0]; draw();
+}
+function data(){return d[sel.value][method.value][mode.value]}
+function draw(){
+ const a=data(),n=a.length,sd=mode.value==='ss';
+ el('units').innerText=sd?'Standart sapma · yüzde puan':'Doğru yönlendirme · %';
+ let html='<thead><tr><th>t / j</th>'+a.map((_,j)=>'<th scope="col">'+(j+1)+'</th>').join('')+'</tr></thead><tbody>';
+ for(let i=0;i<n;i++){
+  html+='<tr><th scope="row">'+(i+1)+'</th>';
+  for(let j=0;j<n;j++){
+   if(j>i){html+='<td></td>';continue}
+   const v=a[i][j],z=v/100;
+   html+='<td class="val" title="Adım '+(i+1)+' · Görev '+(j+1)+'" style="color:'+(z>.52?'white':'#0e2837')+';background:'+sq(z)+'">'+fmt(v)+'</td>';
+  }
+  html+='</tr>';
+ }
+ el('matrix').innerHTML=html+'</tbody>';
+ let last=a[n-1],avg=last.reduce((a,b)=>a+b,0)/n;
+ el('info').innerHTML=sd?'Standart sapma üç tohumdan hücre bazında hesaplandı.':'<span>Son adımda ortalama <b>%'+fmt(avg)+'</b></span><span>Son yeni görev <b>%'+fmt(last[n-1])+'</b></span><span>Görev sayısı <b>'+n+'</b></span>';
+ el('note').innerText=n===2?(sel.value==='ayni'?'Aynı MNIST girdileri iki görevde de kullanıldı.':'İlk görev düz MNIST, ikinci görev döndürülmüş MNIST.'):'1–5 Optdigits · 6–10 MNIST · 11–15 Fashion-MNIST'+(n===50?' · 16–25 KMNIST · 26–50 EMNIST Letters':'');
+}
+el('save').onclick=()=>{
+ const a=data(),n=a.length;
+ const lines=[['t',...a.map((_,i)=>'j'+(i+1))],...a.map((r,i)=>[i+1,...r,...Array(n-r.length).fill('')])];
+ const url=URL.createObjectURL(new Blob(['\ufeff'+lines.map(l=>l.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ const link=document.createElement('a');link.href=url;link.download='R_'+sel.value+'_'+method.value+'_'+mode.value+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+options(sel,Object.keys(d).map(k=>[k,scNames[k]]));sel.onchange=change;method.onchange=draw;mode.onchange=draw;change();
+</script></body></html>

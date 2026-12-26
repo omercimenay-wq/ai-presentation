@@ -1,0 +1,17 @@
+BAŞLA ana Mon Dec 21 21:18:35 2026
+('ana', 101, 'sirali', 0, 4.36)
+('ana', 101, 'kapi', 0, 4.52)
+('ana', 101, 'tekrar', 8, 5.07)
+('ana', 101, 'tekrar', 20, 5.14)
+('ana', 102, 'sirali', 0, 2.78)
+('ana', 102, 'kapi', 0, 3.34)
+('ana', 102, 'tekrar', 20, 3.2)
+('ana', 102, 'tekrar', 8, 3.49)
+('ana', 103, 'kapi', 0, 1.99)
+('ana', 101, 'toplu', 0, 10.95)
+('ana', 103, 'tekrar', 8, 2.87)
+('ana', 103, 'sirali', 0, 3.1)
+('ana', 103, 'tekrar', 20, 2.26)
+('ana', 102, 'toplu', 0, 12.29)
+('ana', 103, 'toplu', 0, 7.4)
+BİTTİ ana Mon Dec 21 21:18:50 2026

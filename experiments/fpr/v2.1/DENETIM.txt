@@ -1,0 +1,8 @@
+40 işlem, 10.700 aday, öz dışlama, saklama ve tekil tahmin sınamaları geçti.
+ana eğitim/doğrulama, eğitim/test, doğrulama/test ortak piksel desenleri 0 0 0
+ayni eğitim/doğrulama, eğitim/test, doğrulama/test ortak piksel desenleri 0 0 0
+olcek eğitim/doğrulama, eğitim/test, doğrulama/test ortak piksel desenleri 0 0 0
+az20 eğitim/doğrulama, eğitim/test, doğrulama/test ortak piksel desenleri 0 0 0
+az50 eğitim/doğrulama, eğitim/test, doğrulama/test ortak piksel desenleri 0 0 0
+buyuk eğitim/doğrulama, eğitim/test, doğrulama/test ortak piksel desenleri 0 0 0
+519 tohum matrisi, 346 özet matrisi, 6615 adım doğrulandı.

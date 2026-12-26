@@ -4,6 +4,14 @@ Bir uzman 6 ile 7'yi ayırt edebiliyor. Peki sisteme bir 7 verildiğinde, görev
 
 [Sunum](<Sürekli Öğrenmede İçsel Görev Tanıma.pdf>) · [İlk deney defteri](reference/Gorev_Yonlendirme.ipynb) · [Günlük deneyler](daily/) · [Ham sonuçlar](results/)
 
+## [V2.1 · Sınırlı bellekle uzman seçimi](experiments/fpr/v2.1/)
+
+15 görevde, görev başına 8 rastgele örnek tutan eğitimsiz yönlendirici %68,31 ± 2,81 doğruluğa ulaştı. Aynı örneklerle ham piksel %64,38, sıralı MLP %55,91 ve görev başına otokodlayıcı %77,07 aldı. Sonuçlar üç tohumun ortalamasıdır.
+
+[Deney raporu](experiments/fpr/v2.1/Gorev_Yonlendirme_Raporu.pdf) · [Tüm tablolar](experiments/fpr/v2.1/SONUCLAR.md) · [V1.1–V1.14 sürümleri](experiments/fpr/)
+
+![Altı yöntemin görev sayısına göre doğru yönlendirme oranları](experiments/fpr/v2.1/sonuc/grafikler/ana_ornek_8.png)
+
 ## Ön bulgular
 
 Split Digits'te doğru uzman verilince rakam doğruluğu %99,41 oldu. Doğru uzmanı ayrıca seçmek gerektiğinde başarı düştü. İlk üç deneysel yöntem, görev başına ortalama aktivasyon kontrolünü geçemedi. Her rakam için ayrı merkez saklamak ise görev tanıma başarısını %71,63'ten %87,11'e çıkardı.
