@@ -4,6 +4,14 @@ Bir uzman 6 ile 7'yi ayırt edebiliyor. Peki sisteme bir 7 verildiğinde, görev
 
 [Sunum](<Sürekli Öğrenmede İçsel Görev Tanıma.pdf>) · [İlk deney defteri](reference/Gorev_Yonlendirme.ipynb) · [Günlük deneyler](daily/) · [Ham sonuçlar](results/)
 
+## [V2.2 · Sabit operatörler ve sınıf istatistikleri](experiments/fpr/v2.2/)
+
+Altı sabit görüntü işlemi ve sınıf etiketleriyle kurulan doğrusal ayırma analizi (LDA), 15 görevde %88,00 doğru yönlendirme sağladı. Aynı karar kuralı ham piksellerle %80,37 aldı. Bir piksel kayma testinde altı işlemin rastgele Fourier özelliklerine göre farkı +31,28 puandı. İki kola da aynı ön işlemi uygulayınca fark +0,61 ± 0,73 puana indi.
+
+Bu karşılaştırmada sınıf ortalamaları ve ortak kovaryans veriden kestiriliyor. V2.1'in sekiz örnekli bellek sınırı burada geçerli değil.
+
+[Doğrulama kontrolü](experiments/fpr/v2.2/sonuc/OZET.md) · [Ön deney](experiments/fpr/v2.2/ON_DENEY.md) · [Gönderilen dosyalar](experiments/fpr/v2.2/gelen/) · [Tekrarlar](experiments/fpr/v2.2/tekrar/)
+
 ## [V2.1 · Sınırlı bellekle uzman seçimi](experiments/fpr/v2.1/)
 
 15 görevde, görev başına 8 rastgele örnek tutan eğitimsiz yönlendirici %68,31 ± 2,81 doğruluğa ulaştı. Aynı örneklerle ham piksel %64,38, sıralı MLP %55,91 ve görev başına otokodlayıcı %77,07 aldı. Sonuçlar üç tohumun ortalamasıdır.

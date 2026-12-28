@@ -1,0 +1,5 @@
+kaynak basina gorev [ 5  5  5 10 25]
+benzer ort n_dizi 10 | ilk 74.6 son 25.6 | KALABALIK 46.7 KAYMA 2.3 | tek basina kal 42.9 kay -1.5 | kayit tazelenirse 36.1 | dizi ss kal 16.2 kay 6.0 | kayma>kal dizi 0
+benzer alt n_dizi 10 | ilk 96.4 son 32.0 | KALABALIK 37.8 KAYMA 26.7 | tek basina kal 15.1 kay 4.0 | kayit tazelenirse 75.7 | dizi ss kal 21.3 kay 21.5 | kayma>kal dizi 0
+farkli ort n_dizi 10 | ilk 84.8 son 22.2 | KALABALIK 45.1 KAYMA 17.5 | tek basina kal 37.7 kay 10.2 | kayit tazelenirse 50.4 | dizi ss kal 7.8 kay 13.0 | kayma>kal dizi 0
+farkli alt n_dizi 10 | ilk 99.3 son 14.6 | KALABALIK 37.3 KAYMA 47.4 | tek basina kal 4.2 kay 14.2 | kayit tazelenirse 92.8 | dizi ss kal 5.3 kay 9.5 | kayma>kal dizi 8

@@ -1,0 +1,10 @@
+# V2.2 ek kontrol planı
+
+Bu plan gönderilen sonuçlar incelendikten sonra, ek karşılaştırma çalıştırılmadan önce yazıldı. Aynı test örnekleri daha önce görüldüğü için bu çalışma dış doğrulama sayılmaz.
+
+1. Üç betiği değiştirmeden V2.1 veri yükleyicisiyle çalıştır. Sayısal satırları gönderilen metinlerle karşılaştır. Süreler bu karşılaştırmanın dışında.
+2. Rakipleri ayarlarken test kullanımını kaldır. Orijinal aday ızgaralarını koru. Her aday, her görev geldiğinde o ana kadarki görevlerle yarışarak yalnızca yeni görevin ayrılmış doğrulaması üzerinde puan alsın. Tüm adaylar aynı veriyi görsün. Önce görevlerin, sonra 101, 102 ve 103 tohumlarının ortalaması en yüksek olan tek ayarı seç. Eşitlikte listedeki ilk değeri kullan. Bu ölçüt yeni görevleri tercih edebilir. Eski doğrulama girdilerini yeniden kullanma.
+3. Temiz 15 görevde seçilen ayarları tüm bozulmalarda, 5° ve özdeş giriş testlerinde, 50 görevde sabitle. Az veri için ayrıca görev başına 20 eğitim ve 5 doğrulama örneğiyle aynı seçimi yap. Test örneğinden veya her tohumun test başarısından ayar seçme. Tam eğitim ve test indeksleri V2.1 ile aynı. Az veride gönderilen kodun örnekleme kuralı geçerli.
+4. Altı sabit işlem ile 304 boyutlu rastgele Fourier özelliklerini aynı sınıf etiketleri ve aynı ortak kovaryanslı karar kuralı altında karşılaştır. Gönderilen düzeltme işlemini iki kola da uygula. Düzeltme ve piksel ile de ölç. Bu son iki kontrol, dönüşümün ve ön işlemenin katkısını ayırmak içindir. 328 boyutlu kol, gönderilen betikte ek bir boyut kontrolü olarak kalır.
+5. Son adımda her görev için doğru uzman oranını ve görevlerin eşit ağırlıklı ortalamasını kaydet. Ana senaryoda, bozulmalarda ve az veride ayrıca üç kaynağı doğru bulma oranını görüntü başına say. Sabit tohumlu aynı denemeleri eşleştir. Özdeş girdilerde %50 beklenir. Tam veride sabit dönüşümlerin üç tekrarı birbirinden bağımsız veri bölmeleri değildir.
+6. Ön deneyin tek sınıflı görevlerini say ve dört koşuldan türetilen kayıp ayrımının cebirini kontrol et. Gövde değişimi deneyini katı izolasyon kanıtı olarak kullanma.
