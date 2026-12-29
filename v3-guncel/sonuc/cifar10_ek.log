@@ -1,0 +1,3 @@
+[   138s] ranpac_buyuk 2 {'lam': 0.1, 'dogrulama': 53.5, 'D': 12576, 'egitim_sn': 122.6, 'sayi': 79209936, 'test_sn': 3.2, 'n_test': 10000, 'sinif': 51.3, 'temiz': 54.1, 'gurultu': 48.9, 'parlak': 52.3, 'kayma': 43.5}
+[   266s] karisik_bizim_buyuk 0 {'lam': 0.1, 'dogrulama': 55.2, 'D': 12576, 'egitim_sn': 122.3, 'sayi': 79209936, 'test_sn': 3.9, 'n_test': 10000, 'sinif': 50.7, 'temiz': 56.4, 'diger_dagilim': [53.71, 53.589999999999996]}
+[   267s] bitti

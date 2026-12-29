@@ -1,0 +1,35 @@
+[    14s] kucuk {'bizim_kucuk': ('yok', 99.8), 'slda_kucuk': ('kontrast', 99.8), 'randumb_kucuk': ('yok|0|0.1|0.0009834453269915197', 100.0), 'ranpac_kucuk': ('yok|0', 100.0)}
+[   155s] buyuk {'bizim_buyuk': ('yok', 100.0), 'slda_buyuk': ('yok', 100.0), 'randumb_buyuk': ('yok|0|0.1|0.0009834453269915197', 100.0), 'ranpac_buyuk': ('yok|0', 100.0)}
+[   172s] bizim_kucuk 0 {'lam': 0.01, 'dogrulama': 99.8, 'D': 304, 'egitim_sn': 9.0, 'sayi': 76760, 'test_sn': 1.5, 'n_test': 100000, 'sinif': 81.1, 'temiz': 99.8, 'gurultu': 99.7, 'parlak': 99.8, 'kayma': 99.3}
+[   203s] parça kucuk {'Gradyan': 90.1, 'Fourier': 82.6, 'Gradyan → Fourier': 52.2, 'Kütle merkezine kaydır': 98.7, 'Merkezli kosinüs': 99.8, 'Kaydır → yön histogramı': 59.9, '- Gradyan': 99.8, '- Fourier': 99.8, '- Gradyan → Fourier': 99.8, '- Kütle merkezine kaydır': 99.9, '- Merkezli kosinüs': 99.3, '- Kaydır → yön histogramı': 99.9}
+[   214s] slda_kucuk 0 {'lam': 0.001, 'dogrulama': 99.7, 'D': 64, 'egitim_sn': 5.8, 'sayi': 8480, 'test_sn': 0.96, 'n_test': 100000, 'sinif': 77.6, 'temiz': 99.8, 'gurultu': 99.7, 'parlak': 99.8, 'kayma': 99.3}
+[   239s] ncm kucuk 0 99.8
+[   252s] randumb_kucuk 0 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 304, 'egitim_sn': 7.0, 'sayi': 76760, 'test_sn': 1.1, 'n_test': 100000, 'sinif': 84.9, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[   267s] ranpac_kucuk 0 {'lam': 1.0, 'dogrulama': 99.9, 'D': 304, 'egitim_sn': 8.0, 'sayi': 76760, 'test_sn': 1.2, 'n_test': 100000, 'sinif': 78.3, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 99.9}
+[   290s] bizim_kucuk 1 {'lam': 0.01, 'dogrulama': 99.8, 'D': 304, 'egitim_sn': 11.9, 'sayi': 76760, 'test_sn': 2.0, 'n_test': 100000, 'sinif': 80.8, 'temiz': 99.9, 'gurultu': 99.8, 'parlak': 99.8, 'kayma': 99.4}
+[   303s] slda_kucuk 1 {'lam': 0.0001, 'dogrulama': 99.8, 'D': 64, 'egitim_sn': 6.5, 'sayi': 8480, 'test_sn': 1.1, 'n_test': 100000, 'sinif': 77.3, 'temiz': 99.8, 'gurultu': 99.7, 'parlak': 99.8, 'kayma': 99.5}
+[   332s] ncm kucuk 1 99.8
+[   347s] randumb_kucuk 1 {'lam': 0.1, 'dogrulama': 100.0, 'D': 304, 'egitim_sn': 7.6, 'sayi': 76760, 'test_sn': 1.1, 'n_test': 100000, 'sinif': 83.9, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 99.9}
+[   364s] ranpac_kucuk 1 {'lam': 1.0, 'dogrulama': 99.9, 'D': 304, 'egitim_sn': 9.1, 'sayi': 76760, 'test_sn': 1.4, 'n_test': 100000, 'sinif': 78.0, 'temiz': 100.0, 'gurultu': 99.9, 'parlak': 100.0, 'kayma': 99.9}
+[   384s] bizim_kucuk 2 {'lam': 0.01, 'dogrulama': 99.6, 'D': 304, 'egitim_sn': 10.9, 'sayi': 76760, 'test_sn': 1.6, 'n_test': 100000, 'sinif': 81.3, 'temiz': 99.7, 'gurultu': 99.6, 'parlak': 99.7, 'kayma': 99.1}
+[   397s] slda_kucuk 2 {'lam': 0.1, 'dogrulama': 99.6, 'D': 64, 'egitim_sn': 6.2, 'sayi': 8480, 'test_sn': 1.1, 'n_test': 100000, 'sinif': 78.1, 'temiz': 99.7, 'gurultu': 99.5, 'parlak': 99.7, 'kayma': 99.1}
+[   426s] ncm kucuk 2 99.6
+[   441s] randumb_kucuk 2 {'lam': 0.1, 'dogrulama': 100.0, 'D': 304, 'egitim_sn': 7.7, 'sayi': 76760, 'test_sn': 1.2, 'n_test': 100000, 'sinif': 83.6, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[   458s] ranpac_kucuk 2 {'lam': 1.0, 'dogrulama': 99.9, 'D': 304, 'egitim_sn': 9.1, 'sayi': 76760, 'test_sn': 1.4, 'n_test': 100000, 'sinif': 77.7, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 99.9}
+[   599s] bizim_buyuk 0 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 105.2, 'sayi': 5521100, 'test_sn': 7.6, 'n_test': 100000, 'sinif': 92.8, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 99.9, 'kayma': 100.0}
+[   618s] slda_buyuk 0 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 784, 'egitim_sn': 10.9, 'sayi': 386120, 'test_sn': 1.1, 'n_test': 100000, 'sinif': 87.6, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[   647s] ncm buyuk 0 100.0
+[   736s] randumb_buyuk 0 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 72.9, 'sayi': 5521100, 'test_sn': 2.8, 'n_test': 100000, 'sinif': 93.3, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[   835s] ranpac_buyuk 0 {'lam': 0.1, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 77.9, 'sayi': 5521100, 'test_sn': 4.0, 'n_test': 100000, 'sinif': 91.9, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[   956s] bizim_buyuk 1 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 88.9, 'sayi': 5521100, 'test_sn': 6.7, 'n_test': 100000, 'sinif': 92.7, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 99.9, 'kayma': 100.0}
+[   972s] slda_buyuk 1 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 784, 'egitim_sn': 10.0, 'sayi': 386120, 'test_sn': 1.1, 'n_test': 100000, 'sinif': 87.7, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[  1003s] ncm buyuk 1 100.0
+[  1099s] randumb_buyuk 1 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 78.2, 'sayi': 5521100, 'test_sn': 3.1, 'n_test': 100000, 'sinif': 93.3, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[  1200s] ranpac_buyuk 1 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 79.2, 'sayi': 5521100, 'test_sn': 4.5, 'n_test': 100000, 'sinif': 93.3, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[  1327s] bizim_buyuk 2 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 93.8, 'sayi': 5521100, 'test_sn': 6.7, 'n_test': 100000, 'sinif': 92.8, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 99.9, 'kayma': 100.0}
+[  1343s] slda_buyuk 2 {'lam': 1.0, 'dogrulama': 100.0, 'D': 784, 'egitim_sn': 9.4, 'sayi': 386120, 'test_sn': 1.1, 'n_test': 100000, 'sinif': 86.4, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[  1372s] ncm buyuk 2 100.0
+[  1462s] randumb_buyuk 2 {'lam': 0.0001, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 73.7, 'sayi': 5521100, 'test_sn': 2.9, 'n_test': 100000, 'sinif': 93.3, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[  1557s] ranpac_buyuk 2 {'lam': 0.1, 'dogrulama': 100.0, 'D': 3224, 'egitim_sn': 74.0, 'sayi': 5521100, 'test_sn': 4.1, 'n_test': 100000, 'sinif': 91.9, 'temiz': 100.0, 'gurultu': 100.0, 'parlak': 100.0, 'kayma': 100.0}
+[  1557s] bitti
+[     0s] bitti

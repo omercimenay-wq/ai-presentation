@@ -1,0 +1,12 @@
+W hazir 41
+temiz görüntüde ölçülen düzey [0.011 0.021 0.026 0.034] eşiği aşan 0.2% gürültülü [0.068 0.098 0.111]
+temiz [89.5 88. ]
+  90 yok iz 32.2 layup 37.2 piksel hatası 0.0953
+ 112 gauss.7 iz 44.2 layup 41.2 piksel hatası 0.0571
+ 137 gauss1 iz 35.2 layup 31.5 piksel hatası 0.0654
+ 161 wiener5 iz 30.8 layup 30.2 piksel hatası 0.0621
+ 185 wiener3 iz 33.0 layup 30.8 piksel hatası 0.0593
+ 209 nlm iz 35.3 layup 32.2 piksel hatası 0.0524
+ 238 dct2.7 iz 55.0 layup 49.0 piksel hatası 0.0435
+ 268 dct2 iz 52.3 layup 51.5 piksel hatası 0.0481
+ 299 dct3.5 iz 49.8 layup 43.5 piksel hatası 0.0479

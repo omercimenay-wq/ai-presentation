@@ -1,0 +1,4 @@
+temel 3200 ('lda', 0.01) temiz (67.8, 71.4) gurultu (52.8, 58.2) 116 sn
+temel 3200 ('ridge', 0.001) temiz (66.4, 70.5) gurultu (45.3, 51.5) 116 sn
+izgara=3,K=178 3204 ('lda', 0.01) temiz (68.3, 71.8) gurultu (55.1, 59.9) 58 sn
+izgara=3,K=178 3204 ('ridge', 0.01) temiz (67.4, 70.9) gurultu (55.1, 59.7) 58 sn

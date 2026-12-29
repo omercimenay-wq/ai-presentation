@@ -1,0 +1,4 @@
+  22 özellik (50000, 5000) float32
+  52 kuruldu
+  57 {'yazar': {'sinif': 24.66, 'gorev': 31.830000000000002}}
+  76 {'yazar': {'sinif': 24.66, 'gorev': 31.830000000000002}, 'bizim': {'sinif': 23.98, 'gorev': 30.97, 'lam': 0.1}}

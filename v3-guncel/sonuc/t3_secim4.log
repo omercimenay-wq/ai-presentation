@@ -1,0 +1,12 @@
+izgara=4,K=100 3200 ('lda', 0.01) temiz (66.5, 70.5) gurultu (54.1, 59.5) 45 sn
+izgara=4,K=100 3200 ('ridge', 0.01) temiz (65.5, 69.4) gurultu (52.8, 58.6) 45 sn
+izgara=3,K=178,olcek=2 3204 ('lda', 0.01) temiz (67.3, 70.8) gurultu (57.7, 62.8) 43 sn
+izgara=3,K=178,olcek=2 3204 ('ridge', 0.01) temiz (66.8, 69.9) gurultu (56.5, 60.8) 43 sn
+izgara=3,K=178,alfa=.5 3204 ('lda', 0.01) temiz (66.7, 70.4) gurultu (57.0, 62.4) 66 sn
+izgara=3,K=178,alfa=.5 3204 ('ridge', 0.01) temiz (65.6, 69.3) gurultu (57.0, 62.4) 66 sn
+izgara=3,K=178,e2=.2 3204 ('lda', 0.01) temiz (68.3, 71.7) gurultu (51.5, 56.6) 69 sn
+izgara=3,K=178,e2=.2 3204 ('ridge', 0.01) temiz (67.4, 70.8) gurultu (50.6, 55.7) 69 sn
+izgara=3,K=178,sozluk=gauss 3204 ('lda', 0.1) temiz (67.6, 70.8) gurultu (38.0, 45.9) 53 sn
+izgara=3,K=178,sozluk=gauss 3204 ('ridge', 0.1) temiz (67.1, 70.4) gurultu (38.6, 46.9) 53 sn
+izgara=3,K=178,kare=8 3204 ('lda', 0.01) temiz (66.4, 70.3) gurultu (55.5, 60.9) 51 sn
+izgara=3,K=178,kare=8 3204 ('ridge', 0.01) temiz (65.6, 69.1) gurultu (54.7, 59.8) 51 sn

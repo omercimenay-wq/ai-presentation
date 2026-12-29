@@ -1,8 +1,28 @@
 # Sürekli öğrenmede içsel görev tanıma
 
-Bir uzman 6 ile 7'yi ayırt edebiliyor. Peki sisteme bir 7 verildiğinde, görev etiketi olmadan o uzmana nasıl ulaşılır? Bu proje, yeni bir yönlendirici eğitmeden doğru uzmanı seçmenin yollarını araştırıyor.
+**Ömer Çimenay · MYZ310E**
 
-[Sunum](<Sürekli Öğrenmede İçsel Görev Tanıma.pdf>) · [İlk deney defteri](reference/Gorev_Yonlendirme.ipynb) · [Günlük deneyler](daily/) · [Ham sonuçlar](results/)
+Bir uzman 6 ile 7'yi ayırt edebiliyor. Peki sisteme bir 7 verildiğinde, görev etiketi olmadan o uzmana nasıl ulaşılır? Proje, yeni bir yönlendirme ağı eğitmeden doğru uzmanı seçmenin yollarını araştırıyor.
+
+## [V3 Güncel · Son araştırma ve Sunum 2](v3-guncel/)
+
+**[Sunum 2 · PDF](presentation2.pdf)** · [Bulgular ve sınırlar](v3-guncel/README.md) · [Protokol](v3-guncel/PROTOKOL.md) · [Kod rehberi](v3-guncel/BENIOKU.md) · [Ham sonuçlar](v3-guncel/sonuc/) · [Kontrol tablosu](v3-guncel/sonuc/kayit_denetimi.csv)
+
+| Koşul | Yöntem | Veri | Doğru uzman | Doğru sınıf |
+|---|---|---|---:|---:|
+| Hazır ağ yok | Yerel Süzgeç + LDA | CIFAR-10 · 5 görev | %77,97 | %74,91 |
+| Hazır ağ yok | Yerel Süzgeç + LDA | CIFAR-100 · 10 görev | %51,57 | %46,45 |
+| Dondurulmuş ViT-B/16 | Katman İzi + ridge | CIFAR-100 · 10 görev | %90,08 | %89,42 |
+
+**Yerel Süzgeç** görüntüyü küçük bölgelerde inceliyor. CIFAR-100'de önceki altı işleme göre 10.000 görüntüde net 1.422 ek doğru yönlendirme yaptı. **Katman İzi** önceden eğitilmiş ağın 12 katmanındaki görüntü parçalarını özetliyor. Bu iki deney farklı bilgi kaynaklarına dayanıyor. Her ikisi de sınıf etiketlerinden yararlanıyor.
+
+İlk iki satır standart görev bölmesini, son satır aynı tahminlerin beş farklı görev bölmesindeki ortalamasını gösteriyor. Yüzdeler temiz test görüntülerine ait. V3'ün kodu, son sunumu ve sonuçları [ayrı klasörde](v3-guncel/) bulunuyor.
+
+---
+
+## Önceki çalışmalar
+
+[Sunum 1 · arşiv](https://github.com/omercimenay-wq/ai-presentation/blob/09a6b4e69d401785f6d7c305a265b427edd95a42/S%C3%BCrekli%20%C3%96%C4%9Frenmede%20%C4%B0%C3%A7sel%20G%C3%B6rev%20Tan%C4%B1ma.pdf) · [İlk deney defteri](reference/Gorev_Yonlendirme.ipynb) · [Günlük deneyler](daily/) · [Önceki sonuçlar](results/)
 
 ## [V2.2 · Sabit operatörler ve sınıf istatistikleri](experiments/fpr/v2.2/)
 
@@ -39,7 +59,7 @@ Bunlar [beş tekrarın](results/main.csv) ortalamalarıdır. Merkez yöntemlerin
 
 **Maliyet.** Yirmi tam permütasyonda belirtiye göre devir ortalama 7,39 uzman ziyaretinde %90,86 görev doğruluğu sağladı. Sırayla arama 11,51 ziyarette %89,82 elde etti. Ziyaret sayısı işlem süresini doğrudan ölçmez. Aynı problemde piksel merkezleriyle %100 elde edilmesi, bu senaryonun kolayca ayırt edilebildiğini gösteriyor.
 
-## Deneyleri çalıştırma
+## İlk Digits deneylerini çalıştırma
 
 Python 3.12 ile, depo kökünde etkin bir sanal ortam kullanarak aşağıdaki komutları çalıştırın. Digits verisi scikit-learn ile gelir. GPU gerekmez.
 

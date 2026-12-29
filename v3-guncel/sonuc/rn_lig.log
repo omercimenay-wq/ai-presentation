@@ -1,0 +1,21 @@
+{'tr': 27037, 'va': 2963, 'te': 10000}
+ncm {'D': 2048, 'sinif': 57.76, 'gorev': [61.31999999999999, 60.29, 60.779999999999994, 61.019999999999996, 60.739999999999995]}
+   5 slda 2048 {'lam': 0.1, 'dogrulama': 72.3, 'sinif': 69.59, 'gorev': [71.98, 71.28, 71.7, 71.69, 71.65]}
+   8 son_ridge 2048 {'lam': 0.0, 'dogrulama': 73.48, 'sinif': 70.64, 'gorev': [73.08, 72.26, 72.65, 72.67, 72.65]}
+  53 ranpac 10000 {'lam': 0.1, 'dogrulama': 74.98, 'sinif': 73.3, 'gorev': [75.48, 74.75, 75.16, 75.16, 75.26]}
+Traceback (most recent call last):
+  File "/home/claude/adil/rn_lig.py", line 20, in <module>
+    ik=np.concatenate([np.arange(bas[i],bas[i+1]) for i in (1,2,5,6,11,12,14,15)]);yar('iz_8blok',lambda k,j:al(k,ik,j),'ridge',RID)
+                                                                                   ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/adil/rn_lig.py", line 12, in yar
+    W=getattr(S,tur)(l);v=va_g(skorla(o,f,S,[W],'va',1024)[0].argmax(1).numpy())
+  File "/home/claude/adil/hazir_ortak.py", line 40, in ridge
+    W=s._coz(C,(s.T-(s.n/N)[:,None]*t[None]).T);return W.float(),((s.n/N)-(t/N)@W).float()
+  File "/home/claude/adil/hazir_ortak.py", line 28, in _coz
+    L=torch.linalg.cholesky(C);X=torch.cholesky_solve(B,L)
+torch._C._LinAlgError: linalg.cholesky: The factorization could not be completed because the input is not positive-definite (the leading minor of order 443 is not positive-definite).
+cikis 1
+{'tr': 27037, 'va': 2963, 'te': 10000}
+  23 iz_8blok 7680 {'lam': 0.0, 'dogrulama': 77.44, 'sinif': 76.02, 'gorev': [77.81, 77.2, 77.63, 77.47, 77.85]}
+ 104 iz_16blok 15104 {'lam': 0.01, 'dogrulama': 79.0, 'sinif': 76.99, 'gorev': [78.71, 78.18, 78.55, 78.46, 78.65]}
+cikis 0
