@@ -1,0 +1,23 @@
+{
+ "0": {
+  "dogrulama": 88.82231617805152,
+  "gorev": 89.15,
+  "girdi": "iz",
+  "etiket": "sinif",
+  "ort": 87.57
+ },
+ "1": {
+  "dogrulama": 88.27007987343805,
+  "gorev": 88.78,
+  "girdi": "iz",
+  "etiket": "sinif",
+  "ort": 87.54
+ },
+ "2": {
+  "dogrulama": 88.92444837335961,
+  "gorev": 89.15,
+  "girdi": "iz",
+  "etiket": "sinif",
+  "ort": 87.65
+ }
+}

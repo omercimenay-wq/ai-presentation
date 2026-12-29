@@ -1,0 +1,432 @@
+{
+ "bizim_kucuk": {
+  "0": {
+   "lam": 0.01,
+   "dogrulama": 99.77000000000001,
+   "D": 304,
+   "egitim_sn": 9.0,
+   "sayi": 76760,
+   "test_sn": 1.47,
+   "n_test": 100000,
+   "sinif": 81.07799999999999,
+   "temiz": 99.849,
+   "gurultu": 99.749,
+   "parlak": 99.811,
+   "kayma": 99.34599999999999
+  },
+  "1": {
+   "lam": 0.01,
+   "dogrulama": 99.81666666666668,
+   "D": 304,
+   "egitim_sn": 11.9,
+   "sayi": 76760,
+   "test_sn": 1.96,
+   "n_test": 100000,
+   "sinif": 80.782,
+   "temiz": 99.873,
+   "gurultu": 99.756,
+   "parlak": 99.83600000000001,
+   "kayma": 99.41499999999999
+  },
+  "2": {
+   "lam": 0.01,
+   "dogrulama": 99.64000000000001,
+   "D": 304,
+   "egitim_sn": 10.9,
+   "sayi": 76760,
+   "test_sn": 1.63,
+   "n_test": 100000,
+   "sinif": 81.267,
+   "temiz": 99.749,
+   "gurultu": 99.597,
+   "parlak": 99.691,
+   "kayma": 99.08
+  }
+ },
+ "parca_kucuk": {
+  "Gradyan": 90.14899999999999,
+  "Fourier": 82.597,
+  "Gradyan → Fourier": 52.223,
+  "Kütle merkezine kaydır": 98.708,
+  "Merkezli kosinüs": 99.833,
+  "Kaydır → yön histogramı": 59.892999999999994,
+  "- Gradyan": 99.845,
+  "- Fourier": 99.836,
+  "- Gradyan → Fourier": 99.84899999999999,
+  "- Kütle merkezine kaydır": 99.87799999999999,
+  "- Merkezli kosinüs": 99.33200000000001,
+  "- Kaydır → yön histogramı": 99.85000000000001
+ },
+ "slda_kucuk": {
+  "0": {
+   "lam": 0.001,
+   "dogrulama": 99.74833333333332,
+   "D": 64,
+   "egitim_sn": 5.8,
+   "sayi": 8480,
+   "test_sn": 0.96,
+   "n_test": 100000,
+   "sinif": 77.559,
+   "temiz": 99.827,
+   "gurultu": 99.7,
+   "parlak": 99.839,
+   "kayma": 99.33599999999998
+  },
+  "1": {
+   "lam": 0.0001,
+   "dogrulama": 99.79666666666667,
+   "D": 64,
+   "egitim_sn": 6.5,
+   "sayi": 8480,
+   "test_sn": 1.12,
+   "n_test": 100000,
+   "sinif": 77.313,
+   "temiz": 99.83200000000001,
+   "gurultu": 99.74,
+   "parlak": 99.838,
+   "kayma": 99.47
+  },
+  "2": {
+   "lam": 0.1,
+   "dogrulama": 99.625,
+   "D": 64,
+   "egitim_sn": 6.2,
+   "sayi": 8480,
+   "test_sn": 1.11,
+   "n_test": 100000,
+   "sinif": 78.05499999999999,
+   "temiz": 99.69500000000001,
+   "gurultu": 99.501,
+   "parlak": 99.703,
+   "kayma": 99.08
+  }
+ },
+ "ncm_kucuk": {
+  "0": {
+   "dogrulama": 99.68,
+   "on": "kontrast",
+   "sayi": 6400,
+   "temiz": 99.777,
+   "sinif": 75.396,
+   "gurultu": 99.64099999999999,
+   "parlak": 99.78599999999999,
+   "kayma": 99.249
+  },
+  "1": {
+   "dogrulama": 99.71666666666667,
+   "on": "kontrast",
+   "sayi": 6400,
+   "temiz": 99.76399999999998,
+   "sinif": 75.468,
+   "gurultu": 99.66300000000001,
+   "parlak": 99.779,
+   "kayma": 99.429
+  },
+  "2": {
+   "dogrulama": 99.515,
+   "on": "kontrast",
+   "sayi": 6400,
+   "temiz": 99.562,
+   "sinif": 76.414,
+   "gurultu": 99.382,
+   "parlak": 99.577,
+   "kayma": 98.90700000000001
+  }
+ },
+ "randumb_kucuk": {
+  "0": {
+   "lam": 0.0001,
+   "dogrulama": 99.975,
+   "D": 304,
+   "egitim_sn": 7.0,
+   "sayi": 76760,
+   "test_sn": 1.1,
+   "n_test": 100000,
+   "sinif": 84.87700000000001,
+   "temiz": 99.995,
+   "gurultu": 99.989,
+   "parlak": 99.99300000000001,
+   "kayma": 99.953
+  },
+  "1": {
+   "lam": 0.1,
+   "dogrulama": 99.97500000000001,
+   "D": 304,
+   "egitim_sn": 7.6,
+   "sayi": 76760,
+   "test_sn": 1.14,
+   "n_test": 100000,
+   "sinif": 83.921,
+   "temiz": 99.99000000000001,
+   "gurultu": 99.98500000000001,
+   "parlak": 99.98600000000002,
+   "kayma": 99.947
+  },
+  "2": {
+   "lam": 0.1,
+   "dogrulama": 99.98333333333333,
+   "D": 304,
+   "egitim_sn": 7.7,
+   "sayi": 76760,
+   "test_sn": 1.25,
+   "n_test": 100000,
+   "sinif": 83.643,
+   "temiz": 99.991,
+   "gurultu": 99.986,
+   "parlak": 99.985,
+   "kayma": 99.96900000000001
+  }
+ },
+ "ranpac_kucuk": {
+  "0": {
+   "lam": 1.0,
+   "dogrulama": 99.935,
+   "D": 304,
+   "egitim_sn": 8.0,
+   "sayi": 76760,
+   "test_sn": 1.19,
+   "n_test": 100000,
+   "sinif": 78.283,
+   "temiz": 99.973,
+   "gurultu": 99.951,
+   "parlak": 99.976,
+   "kayma": 99.887
+  },
+  "1": {
+   "lam": 1.0,
+   "dogrulama": 99.90833333333333,
+   "D": 304,
+   "egitim_sn": 9.1,
+   "sayi": 76760,
+   "test_sn": 1.39,
+   "n_test": 100000,
+   "sinif": 78.013,
+   "temiz": 99.957,
+   "gurultu": 99.936,
+   "parlak": 99.95700000000001,
+   "kayma": 99.85499999999999
+  },
+  "2": {
+   "lam": 1.0,
+   "dogrulama": 99.94000000000001,
+   "D": 304,
+   "egitim_sn": 9.1,
+   "sayi": 76760,
+   "test_sn": 1.41,
+   "n_test": 100000,
+   "sinif": 77.66499999999999,
+   "temiz": 99.97,
+   "gurultu": 99.97,
+   "parlak": 99.983,
+   "kayma": 99.869
+  }
+ },
+ "bizim_buyuk": {
+  "0": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 105.2,
+   "sayi": 5521100,
+   "test_sn": 7.6,
+   "n_test": 100000,
+   "sinif": 92.789,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 99.89099999999999,
+   "kayma": 100.0
+  },
+  "1": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 88.9,
+   "sayi": 5521100,
+   "test_sn": 6.7,
+   "n_test": 100000,
+   "sinif": 92.66799999999999,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 99.87599999999999,
+   "kayma": 100.0
+  },
+  "2": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 93.8,
+   "sayi": 5521100,
+   "test_sn": 6.68,
+   "n_test": 100000,
+   "sinif": 92.782,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 99.858,
+   "kayma": 100.0
+  }
+ },
+ "slda_buyuk": {
+  "0": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 784,
+   "egitim_sn": 10.9,
+   "sayi": 386120,
+   "test_sn": 1.12,
+   "n_test": 100000,
+   "sinif": 87.62299999999999,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 100.0
+  },
+  "1": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 784,
+   "egitim_sn": 10.0,
+   "sayi": 386120,
+   "test_sn": 1.09,
+   "n_test": 100000,
+   "sinif": 87.66000000000001,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 100.0
+  },
+  "2": {
+   "lam": 1.0,
+   "dogrulama": 100.0,
+   "D": 784,
+   "egitim_sn": 9.4,
+   "sayi": 386120,
+   "test_sn": 1.06,
+   "n_test": 100000,
+   "sinif": 86.357,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 100.0
+  }
+ },
+ "ncm_buyuk": {
+  "0": {
+   "dogrulama": 100.0,
+   "on": "yok",
+   "sayi": 78400,
+   "temiz": 100.0,
+   "sinif": 82.04,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 100.0
+  },
+  "1": {
+   "dogrulama": 100.0,
+   "on": "yok",
+   "sayi": 78400,
+   "temiz": 100.0,
+   "sinif": 82.04,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 99.999
+  },
+  "2": {
+   "dogrulama": 100.0,
+   "on": "yok",
+   "sayi": 78400,
+   "temiz": 100.0,
+   "sinif": 82.04,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 99.998
+  }
+ },
+ "randumb_buyuk": {
+  "0": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 72.9,
+   "sayi": 5521100,
+   "test_sn": 2.83,
+   "n_test": 100000,
+   "sinif": 93.326,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 100.0
+  },
+  "1": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 78.2,
+   "sayi": 5521100,
+   "test_sn": 3.14,
+   "n_test": 100000,
+   "sinif": 93.27499999999999,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 100.0
+  },
+  "2": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 73.7,
+   "sayi": 5521100,
+   "test_sn": 2.92,
+   "n_test": 100000,
+   "sinif": 93.283,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 100.0
+  }
+ },
+ "ranpac_buyuk": {
+  "0": {
+   "lam": 0.1,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 77.9,
+   "sayi": 5521100,
+   "test_sn": 3.98,
+   "n_test": 100000,
+   "sinif": 91.89,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 100.0,
+   "kayma": 99.999
+  },
+  "1": {
+   "lam": 0.0001,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 79.2,
+   "sayi": 5521100,
+   "test_sn": 4.47,
+   "n_test": 100000,
+   "sinif": 93.32300000000001,
+   "temiz": 100.0,
+   "gurultu": 99.999,
+   "parlak": 99.997,
+   "kayma": 99.998
+  },
+  "2": {
+   "lam": 0.1,
+   "dogrulama": 100.0,
+   "D": 3224,
+   "egitim_sn": 74.0,
+   "sayi": 5521100,
+   "test_sn": 4.08,
+   "n_test": 100000,
+   "sinif": 91.906,
+   "temiz": 100.0,
+   "gurultu": 100.0,
+   "parlak": 99.999,
+   "kayma": 99.999
+  }
+ }
+}

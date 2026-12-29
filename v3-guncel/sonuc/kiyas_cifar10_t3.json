@@ -1,0 +1,23 @@
+{
+ "0": {
+  "dogrulama": 80.20047973804476,
+  "gorev": 78.58,
+  "girdi": "parca",
+  "etiket": "sinif",
+  "ort": 75.23
+ },
+ "1": {
+  "dogrulama": 78.40177368797983,
+  "gorev": 77.05,
+  "girdi": "parca",
+  "etiket": "sinif",
+  "ort": 75.35999999999999
+ },
+ "2": {
+  "dogrulama": 77.70059570852843,
+  "gorev": 76.78,
+  "girdi": "parca",
+  "etiket": "sinif",
+  "ort": 75.41
+ }
+}
